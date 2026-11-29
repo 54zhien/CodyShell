@@ -111,9 +111,35 @@ PY
 echo "---- app sources"
 find modules -name "*.tsx" -o -name "*.ts" | head -30
 
+section "patch valdi_tsx"
+cd /tmp/probe/app
+echo "---- prefetch"
+bazel fetch //:y_app_ios --repo_env=VALDI_PLATFORM_DEPENDENCIES=ios >/tmp/probe/fetch.log 2>&1 || echo "fetch exited $?"
+OUT=$(bazel info output_base 2>/dev/null || true)
+echo "output_base: ${OUT:-none}"
+for candidate in "$OUT/external/valdi~" "$OUT/external/valdi"; do
+  if [ -d "$candidate" ]; then
+    rm -rf /tmp/valdi-src
+    cp -RL "$candidate" /tmp/valdi-src
+    echo "copied valdi from $candidate"
+    break
+  fi
+done
+if [ -d /tmp/valdi-src/src/valdi_modules/src/valdi/valdi_tsx/src ]; then
+  cat > /tmp/valdi-src/src/valdi_modules/src/valdi/valdi_tsx/src/CompilerIntrinsics.ts <<'TS'
+export function isVersionAtLeast(version: number): boolean {
+  const rt: any = (globalThis as any).runtime;
+  return version === Number.MAX_SAFE_INTEGER || (rt != null && rt.apiVersion >= version);
+}
+TS
+  echo "added valdi_tsx/src/CompilerIntrinsics.ts"
+else
+  echo "valdi source not found, skipping patch"
+fi
+
 section "build (iOS ${VALDI_BUILD_MODE:-device})"
 if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
-  run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios
+  run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios --bazel_args="--override_module=valdi=/tmp/valdi-src"
 
 else
   # rules_apple refuses to package a device app without a provisioning_profile
@@ -203,7 +229,7 @@ PLIST
     -outform der -out /tmp/probe/app/dummy.mobileprovision
   security cms -D -i /tmp/probe/app/dummy.mobileprovision >/dev/null && echo "profile decodes with security cms" || echo "security cms decode failed (openssl fallback expected)"
   run "valdi build ios (device)" run_timeout 3600 valdi build ios --build_config release --no-simulator \
-    --application //:y_app_ios --bazel_args="--ios_signing_cert_name=-"
+    --application //:y_app_ios --bazel_args="--ios_signing_cert_name=- --override_module=valdi=/tmp/valdi-src"
 fi
 
 section "package"
