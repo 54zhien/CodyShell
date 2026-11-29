@@ -78,3 +78,14 @@ jobs:
           path: out/*.ipa
           if-no-files-found: warn
           retention-days: 14
+
+      - name: Upload simulator screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: simulator-shot
+          path: |
+            out/screenshot.png
+            out/app.log
+          if-no-files-found: warn
+          retention-days: 14
