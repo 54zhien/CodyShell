@@ -82,6 +82,7 @@ if ls "${GITHUB_WORKSPACE}"/shell/assets/* >/dev/null 2>&1; then
   echo "copied shell assets: $(ls /tmp/probe/app/shell_assets | tr '\n' ' ')"
 fi
 python3 - <<'PY'
+import os
 import pathlib
 import re
 
@@ -96,7 +97,9 @@ if "shell_prebuilt" not in s:
     print("BUILD.bazel: resources patched")
 s, n = re.subn(
     r'root_component_path = "[^"]*"',
-    'root_component_path = "CodexFeatureRoot@codex_feature/src/CodexFeatureRoot"',
+    'root_component_path = "'
+    + os.environ.get("ROOT_COMPONENT", "CodexFeatureRoot@codex_feature/src/CodexFeatureRoot")
+    + '"',
     s,
     count=1,
 )
@@ -118,6 +121,7 @@ else
   # re-signed on-device, so embed a throwaway profile and force the ad-hoc
   # identity instead of a real certificate.
   python3 - <<'PY'
+import os
 import pathlib
 p = pathlib.Path("/tmp/probe/app/BUILD.bazel")
 s = p.read_text()
