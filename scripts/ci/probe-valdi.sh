@@ -112,23 +112,6 @@ section "build (iOS ${VALDI_BUILD_MODE:-device})"
 if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
   run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios
 
-  section "run in simulator"
-  APP=$(find /tmp/probe/app/bazel-bin -maxdepth 4 -name "*.app" -type d 2>/dev/null | head -1)
-  echo "app bundle: ${APP:-none}"
-  if [ -n "$APP" ]; then
-    DEVICE=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['name'] for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')))" 2>/dev/null || echo "iPhone 17")
-    echo "device: $DEVICE"
-    xcrun simctl boot "$DEVICE" 2>/dev/null || true
-    run_timeout 300 xcrun simctl bootstatus "$DEVICE" -b 2>/dev/null || true
-    xcrun simctl install booted "$APP" && echo "installed"
-    xcrun simctl launch booted com.website.y 2>&1 | head -5
-    sleep 8
-    mkdir -p "${GITHUB_WORKSPACE}/out"
-    xcrun simctl io booted screenshot "${GITHUB_WORKSPACE}/out/screenshot.png" 2>&1 | head -3
-    xcrun simctl spawn booted log show --last 2m --predicate 'process == "y"' > "${GITHUB_WORKSPACE}/out/app.log" 2>&1 || true
-    echo "---- app log tail"
-    tail -60 "${GITHUB_WORKSPACE}/out/app.log" 2>/dev/null || true
-  fi
 else
   # rules_apple refuses to package a device app without a provisioning_profile
   # attribute. We only need the packaged, ad-hoc signed .app so the IPA can be

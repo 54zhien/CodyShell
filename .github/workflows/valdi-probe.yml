@@ -64,8 +64,14 @@ jobs:
           restore-keys: |
             bazel-${{ runner.os }}-
 
-      - name: Probe
+      - name: Build
+        timeout-minutes: 45
         run: bash scripts/ci/probe-valdi.sh
+
+      - name: Run in simulator
+        if: ${{ inputs.mode == 'simulator' }}
+        timeout-minutes: 12
+        run: bash scripts/ci/run-in-simulator.sh
 
       - name: Upload logs
         if: always()
