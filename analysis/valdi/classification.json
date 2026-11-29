@@ -1,0 +1,602 @@
+[
+  {
+    "Name": "dil_generated_components",
+    "Class": "KEEP",
+    "KB": 6133.0
+  },
+  {
+    "Name": "visualization_renderer",
+    "Class": "KEEP",
+    "KB": 5976.0
+  },
+  {
+    "Name": "codex_ui",
+    "Class": "ADAPT",
+    "KB": 1974.0
+  },
+  {
+    "Name": "math_jax",
+    "Class": "KEEP",
+    "KB": 1538.0
+  },
+  {
+    "Name": "dil_widgets",
+    "Class": "KEEP",
+    "KB": 1254.0
+  },
+  {
+    "Name": "codex_core",
+    "Class": "ADAPT",
+    "KB": 1128.0
+  },
+  {
+    "Name": "collaborative_editor",
+    "Class": "ADAPT",
+    "KB": 666.0
+  },
+  {
+    "Name": "chatgpt_subscription_pricing",
+    "Class": "DROP",
+    "KB": 520.0
+  },
+  {
+    "Name": "web_platform",
+    "Class": "ADAPT",
+    "KB": 398.0
+  },
+  {
+    "Name": "valdi_core",
+    "Class": "KEEP",
+    "KB": 323.0
+  },
+  {
+    "Name": "widgets",
+    "Class": "KEEP",
+    "KB": 298.0
+  },
+  {
+    "Name": "oai_conversation",
+    "Class": "ADAPT",
+    "KB": 290.0
+  },
+  {
+    "Name": "chatgpt_wallet",
+    "Class": "DROP",
+    "KB": 260.0
+  },
+  {
+    "Name": "markdown_diff",
+    "Class": "KEEP",
+    "KB": 243.0
+  },
+  {
+    "Name": "oai_ui",
+    "Class": "KEEP",
+    "KB": 230.0
+  },
+  {
+    "Name": "chatgpt_wallet_core",
+    "Class": "DROP",
+    "KB": 222.0
+  },
+  {
+    "Name": "chatgpt_health",
+    "Class": "DROP",
+    "KB": 188.0
+  },
+  {
+    "Name": "chatgpt_finance_connections",
+    "Class": "DROP",
+    "KB": 186.0
+  },
+  {
+    "Name": "dil_core",
+    "Class": "KEEP",
+    "KB": 186.0
+  },
+  {
+    "Name": "chatgpt_explore_feed",
+    "Class": "DROP",
+    "KB": 185.0
+  },
+  {
+    "Name": "chatgpt_finance",
+    "Class": "DROP",
+    "KB": 163.0
+  },
+  {
+    "Name": "dil_text",
+    "Class": "KEEP",
+    "KB": 159.0
+  },
+  {
+    "Name": "valdi_ui",
+    "Class": "KEEP",
+    "KB": 155.0
+  },
+  {
+    "Name": "chatgpt_family",
+    "Class": "DROP",
+    "KB": 141.0
+  },
+  {
+    "Name": "chatgpt_multiplayer",
+    "Class": "DROP",
+    "KB": 137.0
+  },
+  {
+    "Name": "dil_sandbox",
+    "Class": "KEEP",
+    "KB": 133.0
+  },
+  {
+    "Name": "chatgpt_wallet_approval",
+    "Class": "DROP",
+    "KB": 133.0
+  },
+  {
+    "Name": "chatgpt_finance_accounts",
+    "Class": "DROP",
+    "KB": 130.0
+  },
+  {
+    "Name": "code_highlight",
+    "Class": "KEEP",
+    "KB": 119.0
+  },
+  {
+    "Name": "valdi_rxjs",
+    "Class": "KEEP",
+    "KB": 113.0
+  },
+  {
+    "Name": "personalization_settings_ui",
+    "Class": "ADAPT",
+    "KB": 110.0
+  },
+  {
+    "Name": "chatgpt_shopping",
+    "Class": "DROP",
+    "KB": 110.0
+  },
+  {
+    "Name": "dil_charts",
+    "Class": "KEEP",
+    "KB": 109.0
+  },
+  {
+    "Name": "chatgpt_finance_transactions",
+    "Class": "DROP",
+    "KB": 106.0
+  },
+  {
+    "Name": "chatgpt_services",
+    "Class": "ADAPT",
+    "KB": 106.0
+  },
+  {
+    "Name": "dil_renderer",
+    "Class": "KEEP",
+    "KB": 102.0
+  },
+  {
+    "Name": "memory_settings_ui",
+    "Class": "ADAPT",
+    "KB": 83.0
+  },
+  {
+    "Name": "chatgpt_learning",
+    "Class": "DROP",
+    "KB": 79.0
+  },
+  {
+    "Name": "chatgpt_maps",
+    "Class": "DROP",
+    "KB": 73.0
+  },
+  {
+    "Name": "chatgpt_commerce_reporting",
+    "Class": "DROP",
+    "KB": 72.0
+  },
+  {
+    "Name": "custom_instructions_ui",
+    "Class": "ADAPT",
+    "KB": 68.0
+  },
+  {
+    "Name": "chatgpt_library",
+    "Class": "ADAPT",
+    "KB": 63.0
+  },
+  {
+    "Name": "chatgpt_beacon_artwork",
+    "Class": "DROP",
+    "KB": 62.0
+  },
+  {
+    "Name": "markdown",
+    "Class": "KEEP",
+    "KB": 61.0
+  },
+  {
+    "Name": "dil_compiler",
+    "Class": "KEEP",
+    "KB": 58.0
+  },
+  {
+    "Name": "chatgpt_wallet_strings",
+    "Class": "DROP",
+    "KB": 55.0
+  },
+  {
+    "Name": "oai_integration_fixtures",
+    "Class": "ADAPT",
+    "KB": 53.0
+  },
+  {
+    "Name": "olympic_records",
+    "Class": "ADAPT",
+    "KB": 44.0
+  },
+  {
+    "Name": "foundation",
+    "Class": "KEEP",
+    "KB": 43.0
+  },
+  {
+    "Name": "oai_authentication_session",
+    "Class": "ADAPT",
+    "KB": 40.0
+  },
+  {
+    "Name": "codex_feature",
+    "Class": "ADAPT",
+    "KB": 38.0
+  },
+  {
+    "Name": "chatgpt_ads",
+    "Class": "DROP",
+    "KB": 32.0
+  },
+  {
+    "Name": "oai_core",
+    "Class": "KEEP",
+    "KB": 32.0
+  },
+  {
+    "Name": "oai_platform_services",
+    "Class": "ADAPT",
+    "KB": 31.0
+  },
+  {
+    "Name": "cel",
+    "Class": "KEEP",
+    "KB": 30.0
+  },
+  {
+    "Name": "dil_cel",
+    "Class": "KEEP",
+    "KB": 29.0
+  },
+  {
+    "Name": "chatgpt_global_search",
+    "Class": "DROP",
+    "KB": 27.0
+  },
+  {
+    "Name": "codex_protocol",
+    "Class": "ADAPT",
+    "KB": 25.0
+  },
+  {
+    "Name": "valdi_octane",
+    "Class": "KEEP",
+    "KB": 24.0
+  },
+  {
+    "Name": "codex_api",
+    "Class": "ADAPT",
+    "KB": 24.0
+  },
+  {
+    "Name": "oai_reasoning",
+    "Class": "KEEP",
+    "KB": 24.0
+  },
+  {
+    "Name": "valdi_navigation",
+    "Class": "KEEP",
+    "KB": 23.0
+  },
+  {
+    "Name": "olympic_connections",
+    "Class": "ADAPT",
+    "KB": 22.0
+  },
+  {
+    "Name": "native_menu",
+    "Class": "ADAPT",
+    "KB": 19.0
+  },
+  {
+    "Name": "latex",
+    "Class": "KEEP",
+    "KB": 17.0
+  },
+  {
+    "Name": "coreutils",
+    "Class": "KEEP",
+    "KB": 15.0
+  },
+  {
+    "Name": "valdi_http",
+    "Class": "ADAPT",
+    "KB": 14.0
+  },
+  {
+    "Name": "worker",
+    "Class": "KEEP",
+    "KB": 13.0
+  },
+  {
+    "Name": "chatgpt_health_preview",
+    "Class": "DROP",
+    "KB": 11.0
+  },
+  {
+    "Name": "settings_text_editor",
+    "Class": "ADAPT",
+    "KB": 9.0
+  },
+  {
+    "Name": "json_patch",
+    "Class": "KEEP",
+    "KB": 8.0
+  },
+  {
+    "Name": "codex_logging",
+    "Class": "ADAPT",
+    "KB": 8.0
+  },
+  {
+    "Name": "oai_web_launcher",
+    "Class": "ADAPT",
+    "KB": 7.0
+  },
+  {
+    "Name": "svg",
+    "Class": "KEEP",
+    "KB": 6.0
+  },
+  {
+    "Name": "oai_websocket",
+    "Class": "ADAPT",
+    "KB": 6.0
+  },
+  {
+    "Name": "oai_attachments",
+    "Class": "ADAPT",
+    "KB": 6.0
+  },
+  {
+    "Name": "valdi_test_utils",
+    "Class": "KEEP",
+    "KB": 6.0
+  },
+  {
+    "Name": "math_renderer",
+    "Class": "KEEP",
+    "KB": 5.0
+  },
+  {
+    "Name": "source_map",
+    "Class": "KEEP",
+    "KB": 5.0
+  },
+  {
+    "Name": "oai_file_picker",
+    "Class": "ADAPT",
+    "KB": 5.0
+  },
+  {
+    "Name": "drawing",
+    "Class": "KEEP",
+    "KB": 5.0
+  },
+  {
+    "Name": "bridge_observables",
+    "Class": "KEEP",
+    "KB": 4.0
+  },
+  {
+    "Name": "client_sql",
+    "Class": "ADAPT",
+    "KB": 4.0
+  },
+  {
+    "Name": "dil_code_highlight",
+    "Class": "KEEP",
+    "KB": 4.0
+  },
+  {
+    "Name": "lottie",
+    "Class": "KEEP",
+    "KB": 3.0
+  },
+  {
+    "Name": "persistence",
+    "Class": "ADAPT",
+    "KB": 2.0
+  },
+  {
+    "Name": "dil_math",
+    "Class": "KEEP",
+    "KB": 2.0
+  },
+  {
+    "Name": "chatgpt_application",
+    "Class": "ADAPT",
+    "KB": 2.0
+  },
+  {
+    "Name": "oai_tracing",
+    "Class": "ADAPT",
+    "KB": 2.0
+  },
+  {
+    "Name": "valdi_platform_alert",
+    "Class": "KEEP",
+    "KB": 2.0
+  },
+  {
+    "Name": "oai_logging",
+    "Class": "ADAPT",
+    "KB": 2.0
+  },
+  {
+    "Name": "oai_metrics_service",
+    "Class": "ADAPT",
+    "KB": 2.0
+  },
+  {
+    "Name": "mobile_file_saver",
+    "Class": "ADAPT",
+    "KB": 2.0
+  },
+  {
+    "Name": "audio_player",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "chatgpt_subscription_pricing_artwork",
+    "Class": "DROP",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_authentication_transport",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "valdi_runtime_bindings",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_background_execution",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "codewalk_protocol",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "valdi_ui_theme",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_qr_scanner",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "valdi_platform_browser",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "dil_icon_assets",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_voice_service",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "olympic_health_home",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_reasoning_api",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_notifications",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_authentication",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "olympic_analytics",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_celsius",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "oai_crypto",
+    "Class": "ADAPT",
+    "KB": 1.0
+  },
+  {
+    "Name": "valdi_tsx",
+    "Class": "KEEP",
+    "KB": 1.0
+  },
+  {
+    "Name": "ecosystem_instrumentation",
+    "Class": "KEEP",
+    "KB": 0.0
+  },
+  {
+    "Name": "valdi_webview",
+    "Class": "KEEP",
+    "KB": 0.0
+  },
+  {
+    "Name": "address_autocomplete",
+    "Class": "ADAPT",
+    "KB": 0.0
+  },
+  {
+    "Name": "oai_data_sources",
+    "Class": "KEEP",
+    "KB": 0.0
+  },
+  {
+    "Name": "oai_device_integrity",
+    "Class": "ADAPT",
+    "KB": 0.0
+  },
+  {
+    "Name": "oai_location_service",
+    "Class": "KEEP",
+    "KB": 0.0
+  },
+  {
+    "Name": "valdi_module_updates",
+    "Class": "KEEP",
+    "KB": 0.0
+  },
+  {
+    "Name": "valdi_root_safe_area",
+    "Class": "KEEP",
+    "KB": 0.0
+  }
+]

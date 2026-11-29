@@ -1,0 +1,1 @@
+"use strict";function t(t){return t<1024?`${String(t)} B`:t<1048576?`${String(Math.max(1,Math.round(t/1024)))} KB`:`${(t/1048576).toFixed(1)} MB`}Object.defineProperty(exports,"__esModule",{value:!0}),exports.formatAttachmentSize=void 0,exports.formatAttachmentSize=t;

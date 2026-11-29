@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexInvocationKind=void 0,function(e){e[e.Plugin=0]="Plugin",e[e.Skill=1]="Skill"}(e||(exports.CodexInvocationKind=e={}));

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.composerPredictionPlugin=void 0;const e=require("valdi_core/src/JSX"),o=e.jsx;exports.composerPredictionPlugin={id:"composer.prediction",prediction:({prediction:e})=>e};

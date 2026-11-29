@@ -1,0 +1,8491 @@
+{
+  "root": "D:\\OrcaWorkspace\\_re\\chatgpt-ipa\\valdi",
+  "totals": {
+    "modules": 120,
+    "files": 8274,
+    "bytes": 26265843
+  },
+  "modules": [
+    {
+      "name": "dil_generated_components",
+      "files": 324,
+      "bytes": 6280439,
+      "assets": [],
+      "requires": 321,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "dil_sandbox"
+      ]
+    },
+    {
+      "name": "visualization_renderer",
+      "files": 10,
+      "bytes": 6119760,
+      "assets": [
+        {
+          "name": "runtime_bundle__THIRD_PARTY_NOTICES.json",
+          "bytes": 89579
+        }
+      ],
+      "requires": 20,
+      "unresolved": 3,
+      "dependedOnBy": [
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "codex_ui",
+      "files": 359,
+      "bytes": 2021037,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 2812
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 27893
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 27222
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 28685
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 31155
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 25144
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 25347
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 25310
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 24850
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 25580
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 29000
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 24229
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 25207
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 25185
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 25041
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 25577
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 25766
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 25756
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 30783
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 30628
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 25259
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 25991
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 28961
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 24684
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 25178
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 25223
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 26200
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 32411
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 28826
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 32335
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 25562
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 25486
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 25313
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 28928
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 33508
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 28878
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 30851
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 24946
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 33949
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 24896
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 25345
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 30561
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 25415
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 25459
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 25116
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 25541
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 28851
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 25398
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 25026
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 25725
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 25130
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 28452
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 25170
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 25179
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 33813
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 32749
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 30670
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 25348
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 25187
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 28753
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 27723
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 26078
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 24373
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 24507
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 24524
+        }
+      ],
+      "requires": 421,
+      "unresolved": 2,
+      "dependedOnBy": [
+        "codex_feature"
+      ]
+    },
+    {
+      "name": "math_jax",
+      "files": 233,
+      "bytes": 1575115,
+      "assets": [],
+      "requires": 337,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "dil_math",
+        "math_renderer"
+      ]
+    },
+    {
+      "name": "dil_widgets",
+      "files": 453,
+      "bytes": 1284138,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 176
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 4883
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 2379
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 2341
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 2622
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 2489
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 2257
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 2252
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 2256
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 2197
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 2241
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 2520
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 2172
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 2259
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 2254
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 2206
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 2214
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 2266
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 2278
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 2510
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 2554
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 2259
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 2306
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 2476
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 2195
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 2218
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 2253
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 2298
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 2677
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 2464
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 2638
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 2283
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 2266
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 2232
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 2494
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 2743
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 2462
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 2546
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 2198
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 2746
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 2208
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 2238
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 2532
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 2263
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 2253
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 2237
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 2267
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 2538
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 2269
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 2236
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 2235
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 2218
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 2453
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 2218
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 2199
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 2720
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 2744
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 2623
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 2237
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 2230
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 2511
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 2377
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 2243
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 2182
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 2194
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 2188
+        }
+      ],
+      "requires": 480,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "chatgpt_finance",
+        "chatgpt_learning",
+        "oai_conversation"
+      ]
+    },
+    {
+      "name": "codex_core",
+      "files": 345,
+      "bytes": 1154743,
+      "assets": [
+        {
+          "name": "computer_use_app_discovery.bin",
+          "bytes": 7218
+        },
+        {
+          "name": "resources__draft_worktree.sh",
+          "bytes": 9567
+        },
+        {
+          "name": "resources__workspace_diff_snapshot.sh",
+          "bytes": 4767
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 3644
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 3486
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 4012
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 4251
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 3274
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 3315
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 3264
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 3204
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 3360
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 4070
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 3028
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 3286
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 3279
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 3230
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 3220
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 3387
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 3379
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 4258
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 4244
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 3259
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 3327
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 3964
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 3210
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 3272
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 3334
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 3381
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 4443
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 3920
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 4425
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 3319
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 3290
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 3245
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 4006
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 4576
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 3848
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 4376
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 3245
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 5026
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 3232
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 3266
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 4220
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 3298
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 3312
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 3308
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 3345
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 3786
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 3267
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 3245
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 3331
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 3338
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 3858
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 3274
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 3220
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 4581
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 4406
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 4285
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 3251
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 3243
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 3821
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 3768
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 3381
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 3028
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 3034
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 3052
+        }
+      ],
+      "requires": 257,
+      "unresolved": 3,
+      "dependedOnBy": [
+        "codex_feature"
+      ]
+    },
+    {
+      "name": "collaborative_editor",
+      "files": 36,
+      "bytes": 681825,
+      "assets": [
+        {
+          "name": "runtime_bundle__THIRD_PARTY_NOTICES.json",
+          "bytes": 88529
+        },
+        {
+          "name": "runtime_bundle__versions.json",
+          "bytes": 7266
+        }
+      ],
+      "requires": 33,
+      "unresolved": 3,
+      "dependedOnBy": [
+        "chatgpt_multiplayer"
+      ]
+    },
+    {
+      "name": "chatgpt_subscription_pricing",
+      "files": 290,
+      "bytes": 532876,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 912
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 8685
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 163419
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 164135
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 170178
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 178064
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 155739
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 156253
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 156486
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 154408
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 155689
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 170297
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 151906
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 155756
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 155528
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 154938
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 156682
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 157753
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 157784
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 174982
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 176287
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 155910
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 157891
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 171548
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 156911
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 157014
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 155218
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 159535
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 186760
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 172883
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 184207
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 158581
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 157005
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 156592
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 168420
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 185434
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 170376
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 177230
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 157674
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 193567
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 154465
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 156113
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 176638
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 157354
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 156357
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 155242
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 156600
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 171562
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 156331
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 156022
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 157957
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 156143
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 168253
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 155186
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 155645
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 193432
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 184298
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 177866
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 157775
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 156780
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 170942
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 166150
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 160316
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 153205
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 153116
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 153395
+        }
+      ],
+      "requires": 153,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "web_platform",
+      "files": 19,
+      "bytes": 407451,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 50
+        }
+      ],
+      "requires": 20,
+      "unresolved": 3,
+      "dependedOnBy": [
+        "valdi_core"
+      ]
+    },
+    {
+      "name": "valdi_core",
+      "files": 177,
+      "bytes": 330244,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 1003
+        }
+      ],
+      "requires": 148,
+      "unresolved": 10,
+      "dependedOnBy": [
+        "chatgpt_ads",
+        "chatgpt_application",
+        "chatgpt_beacon_artwork",
+        "chatgpt_commerce_reporting",
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_finance",
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_finance_transactions",
+        "chatgpt_global_search",
+        "chatgpt_health",
+        "chatgpt_health_preview",
+        "chatgpt_learning",
+        "chatgpt_library",
+        "chatgpt_maps",
+        "chatgpt_multiplayer",
+        "chatgpt_services",
+        "chatgpt_shopping",
+        "chatgpt_subscription_pricing",
+        "chatgpt_subscription_pricing_artwork",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "chatgpt_wallet_core",
+        "chatgpt_wallet_strings",
+        "client_sql",
+        "code_highlight",
+        "codex_core",
+        "codex_feature",
+        "codex_ui",
+        "collaborative_editor",
+        "custom_instructions_ui",
+        "dil_cel",
+        "dil_charts",
+        "dil_code_highlight",
+        "dil_compiler",
+        "dil_core",
+        "dil_icon_assets",
+        "dil_sandbox",
+        "dil_text",
+        "dil_widgets",
+        "drawing",
+        "foundation",
+        "latex",
+        "lottie",
+        "math_jax",
+        "memory_settings_ui",
+        "mobile_file_saver",
+        "native_menu",
+        "oai_attachments",
+        "oai_authentication_session",
+        "oai_conversation",
+        "oai_core",
+        "oai_integration_fixtures",
+        "oai_logging",
+        "oai_metrics_service",
+        "oai_platform_services",
+        "oai_qr_scanner",
+        "oai_reasoning",
+        "oai_ui",
+        "oai_web_launcher",
+        "oai_websocket",
+        "olympic_connections",
+        "olympic_health_home",
+        "olympic_records",
+        "persistence",
+        "personalization_settings_ui",
+        "settings_text_editor",
+        "source_map",
+        "svg",
+        "valdi_http",
+        "valdi_navigation",
+        "valdi_octane",
+        "valdi_platform_alert",
+        "valdi_platform_browser",
+        "valdi_test_utils",
+        "valdi_ui",
+        "valdi_ui_theme",
+        "visualization_renderer",
+        "web_platform",
+        "widgets",
+        "worker"
+      ]
+    },
+    {
+      "name": "widgets",
+      "files": 138,
+      "bytes": 305040,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 496
+        }
+      ],
+      "requires": 116,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "chatgpt_health",
+        "chatgpt_wallet",
+        "codex_ui",
+        "oai_ui",
+        "valdi_ui"
+      ]
+    },
+    {
+      "name": "oai_conversation",
+      "files": 68,
+      "bytes": 296979,
+      "assets": [],
+      "requires": 150,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "codex_feature",
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "chatgpt_wallet",
+      "files": 39,
+      "bytes": 265900,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 320
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 9433
+        }
+      ],
+      "requires": 110,
+      "unresolved": 2,
+      "dependedOnBy": [
+        "chatgpt_wallet_approval"
+      ]
+    },
+    {
+      "name": "markdown_diff",
+      "files": 5,
+      "bytes": 248705,
+      "assets": [
+        {
+          "name": "runtime_bundle__THIRD_PARTY_NOTICES.json",
+          "bytes": 77638
+        }
+      ],
+      "requires": 1,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_ui",
+      "files": 254,
+      "bytes": 235042,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 208
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 38321
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 1402
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 1369
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 1379
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 1518
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 1263
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 1269
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 1262
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 1240
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 1281
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 1429
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 1228
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 1263
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 1262
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 1264
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 1263
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 1282
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 1282
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 1519
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 1559
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 1266
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 1297
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 1368
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 1251
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 1277
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 1271
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 1315
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 1517
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 1413
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 1562
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 1292
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 1277
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 1280
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 1388
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 1606
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 1410
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 1513
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 1271
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 1714
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 1255
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 1281
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 1508
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 1251
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 1255
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 1253
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 1259
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 1393
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 1264
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 1265
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 1294
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 1258
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 1361
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 1242
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 1254
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 1643
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 1595
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 1531
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 1275
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 1261
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 1410
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 1390
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 1304
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 1252
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 1234
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 1240
+        }
+      ],
+      "requires": 86,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_ads",
+        "chatgpt_beacon_artwork",
+        "chatgpt_commerce_reporting",
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_finance",
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_finance_transactions",
+        "chatgpt_global_search",
+        "chatgpt_health",
+        "chatgpt_health_preview",
+        "chatgpt_learning",
+        "chatgpt_library",
+        "chatgpt_maps",
+        "chatgpt_shopping",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "codex_feature",
+        "codex_ui",
+        "custom_instructions_ui",
+        "dil_core",
+        "dil_text",
+        "memory_settings_ui",
+        "oai_conversation",
+        "oai_integration_fixtures",
+        "oai_reasoning",
+        "oai_web_launcher",
+        "personalization_settings_ui",
+        "settings_text_editor"
+      ]
+    },
+    {
+      "name": "chatgpt_wallet_core",
+      "files": 225,
+      "bytes": 227293,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 38417
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 38385
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 39337
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 43653
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 35947
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 35960
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 36017
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 35749
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 36138
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 40105
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 35453
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 35988
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 35952
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 35872
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 35837
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 36159
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 36170
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 42890
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 42622
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 35927
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 36358
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 39542
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 35746
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 36335
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 35926
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 38045
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 43560
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 39434
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 44273
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 36788
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 36289
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 36147
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 39614
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 44003
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 46541
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 42634
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 35785
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 44459
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 35666
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 35927
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 41903
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 35931
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 36077
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 36014
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 36000
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 39483
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 36064
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 35934
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 36292
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 35906
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 39387
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 35839
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 35835
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 44581
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 43818
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 42940
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 35722
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 35758
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 39556
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 38593
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 36404
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 35921
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 35974
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 36058
+        }
+      ],
+      "requires": 65,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_wallet"
+      ]
+    },
+    {
+      "name": "chatgpt_health",
+      "files": 225,
+      "bytes": 192590,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 252
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 18066
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 17476
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 19473
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 21465
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 16012
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 16436
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 16326
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 15941
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 16483
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 19750
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 15172
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 16268
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 16159
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 15896
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 16059
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 16772
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 16920
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 20817
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 21041
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 16147
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 16997
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 19434
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 15769
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 16071
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 16368
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 17024
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 22879
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 19187
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 22354
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 16364
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 16390
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 16719
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 19366
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 22601
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 19462
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 21058
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 15926
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 24327
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 15970
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 16302
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 20737
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 16457
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 16503
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 16375
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 16554
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 19545
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 16316
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 16206
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 16276
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 16158
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 19151
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 16132
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 15935
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 22852
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 21871
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 21348
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 16125
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 15895
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 19440
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 18073
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 17143
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 15384
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 15398
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 15386
+        }
+      ],
+      "requires": 108,
+      "unresolved": 12,
+      "dependedOnBy": [
+        "chatgpt_health_preview"
+      ]
+    },
+    {
+      "name": "chatgpt_finance_connections",
+      "files": 218,
+      "bytes": 190564,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 1152
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 17038
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 47144
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 45490
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 48806
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 57535
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 41778
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 42383
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 42155
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 42128
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 43309
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 51605
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 40619
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 42363
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 42197
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 41504
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 41715
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 43461
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 43000
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 55080
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 56595
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 41875
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 43841
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 49522
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 41800
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 43047
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 42278
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 44282
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 58561
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 49572
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 58196
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 42290
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 42463
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 42285
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 49552
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 61157
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 50181
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 55606
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 42001
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 63408
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 41751
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 42419
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 54422
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 42624
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 42548
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 42329
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 42819
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 49328
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 42182
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 41750
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 42624
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 42598
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 48751
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 41848
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 42355
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 61338
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 58131
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 55025
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 42880
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 41792
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 49886
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 48495
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 45040
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 40635
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 40614
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 40711
+        }
+      ],
+      "requires": 68,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "dil_core",
+      "files": 236,
+      "bytes": 190120,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 307
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 304
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 297
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 307
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 290
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 292
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 293
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 299
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 307
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 292
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 293
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 298
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 304
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 293
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 314
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 314
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 290
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 299
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 304
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 303
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 294
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 294
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 343
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 316
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 345
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 294
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 299
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 299
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 333
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 318
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 317
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 294
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 327
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 291
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 290
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 321
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 291
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 296
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 294
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 299
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 293
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 294
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 304
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 292
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 324
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 322
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 327
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 296
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 298
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 314
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 305
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 299
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 297
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 294
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 294
+        }
+      ],
+      "requires": 78,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "chatgpt_maps",
+        "chatgpt_wallet_approval",
+        "codex_ui",
+        "dil_charts",
+        "dil_code_highlight",
+        "dil_text",
+        "dil_widgets",
+        "oai_conversation"
+      ]
+    },
+    {
+      "name": "chatgpt_explore_feed",
+      "files": 234,
+      "bytes": 189950,
+      "assets": [
+        {
+          "name": "fixtures__explore-v2.sample.json",
+          "bytes": 28550
+        },
+        {
+          "name": "res.assetcatalog",
+          "bytes": 92
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 1356
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 9210
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 9029
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 9516
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 10229
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 8419
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 8596
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 8477
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 8298
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 8560
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 9467
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 8280
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 8439
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 8415
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 8348
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 8434
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 8535
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 8521
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 10314
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 10033
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 8422
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 8591
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 9544
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 8349
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 8391
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 8449
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 8878
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 10358
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 9486
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 10824
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 8809
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 8482
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 8477
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 9424
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 11028
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 9379
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 9992
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 8433
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 11344
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 8308
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 8423
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 10147
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 8484
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 8433
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 8419
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 8496
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 9425
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 8454
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 8394
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 8574
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 8491
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 9298
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 8345
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 8381
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 11128
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 10432
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 10071
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 8557
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 8457
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 9562
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 9245
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 8748
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 8263
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 8284
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 8303
+        }
+      ],
+      "requires": 92,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_finance",
+      "files": 217,
+      "bytes": 166818,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 12982
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 12740
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 13628
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 15098
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 11593
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 11707
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 11658
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 11342
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 11652
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 14077
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 11167
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 11674
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 11666
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 11581
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 11512
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 11944
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 11876
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 14517
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 14569
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 11642
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 12022
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 13712
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 11590
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 11766
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 11582
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 11960
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 16202
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 13796
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 15523
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 11712
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 11849
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 11813
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 13667
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 16263
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 13795
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 14534
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 11577
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 16644
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 11414
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 11557
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 14252
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 11744
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 11720
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 11618
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 11857
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 13642
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 11672
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 11643
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 11827
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 11821
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 13378
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 11499
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 11546
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 16651
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 15541
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 14473
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 11687
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 11472
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 13859
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 12938
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 12315
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 11105
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 11157
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 11147
+        }
+      ],
+      "requires": 48,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_finance_transactions"
+      ]
+    },
+    {
+      "name": "dil_text",
+      "files": 234,
+      "bytes": 162898,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 584
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 539
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 568
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 625
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 517
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 510
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 519
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 523
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 518
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 560
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 505
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 509
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 509
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 533
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 531
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 512
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 512
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 568
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 634
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 520
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 524
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 561
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 517
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 516
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 521
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 541
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 611
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 567
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 748
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 523
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 526
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 525
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 549
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 680
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 571
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 610
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 524
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 675
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 527
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 515
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 642
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 532
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 513
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 511
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 515
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 610
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 523
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 523
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 528
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 519
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 557
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 523
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 533
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 670
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 689
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 646
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 522
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 519
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 562
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 558
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 558
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 511
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 511
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 511
+        }
+      ],
+      "requires": 101,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "chatgpt_maps",
+        "codex_ui",
+        "dil_code_highlight",
+        "dil_widgets",
+        "oai_conversation"
+      ]
+    },
+    {
+      "name": "valdi_ui",
+      "files": 49,
+      "bytes": 159145,
+      "assets": [],
+      "requires": 37,
+      "unresolved": 4,
+      "dependedOnBy": [
+        "chatgpt_commerce_reporting",
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_finance_connections",
+        "chatgpt_health",
+        "chatgpt_learning",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "codex_ui",
+        "custom_instructions_ui",
+        "dil_core",
+        "dil_widgets",
+        "memory_settings_ui",
+        "oai_conversation",
+        "oai_integration_fixtures",
+        "oai_ui",
+        "personalization_settings_ui",
+        "settings_text_editor",
+        "visualization_renderer"
+      ]
+    },
+    {
+      "name": "chatgpt_family",
+      "files": 216,
+      "bytes": 144603,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 56
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 36229
+        },
+        {
+          "name": "res__carousel.assetcatalog",
+          "bytes": 160
+        },
+        {
+          "name": "res__carousel__carousel.html",
+          "bytes": 353041
+        },
+        {
+          "name": "res__google-connection.assetcatalog",
+          "bytes": 64
+        },
+        {
+          "name": "res__messages-completion.assetcatalog",
+          "bytes": 56
+        },
+        {
+          "name": "res__messages-completion__family-setup-loading-dark.json",
+          "bytes": 1544751
+        },
+        {
+          "name": "res__messages-completion__family-setup-loading-light.json",
+          "bytes": 1545837
+        },
+        {
+          "name": "res__welcome.assetcatalog",
+          "bytes": 104
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 22326
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 21608
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 23172
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 26160
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 19048
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 19569
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 19138
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 18909
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 19642
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 24354
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 18347
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 19450
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 19467
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 18808
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 19031
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 19902
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 19862
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 25384
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 25590
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 19040
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 19840
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 23399
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 19154
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 19495
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 19362
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 20498
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 27125
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 23166
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 27474
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 19823
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 19435
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 19251
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 22849
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 28376
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 23297
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 25829
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 19297
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 29120
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 18802
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 19121
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 25749
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 19303
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 19413
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 19357
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 19508
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 22869
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 19146
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 19322
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 19574
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 19305
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 22346
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 18984
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 19189
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 29154
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 27211
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 26003
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 19512
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 19127
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 23386
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 22481
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 20648
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 18447
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 18544
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 18587
+        }
+      ],
+      "requires": 49,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_multiplayer",
+      "files": 31,
+      "bytes": 140595,
+      "assets": [],
+      "requires": 47,
+      "unresolved": 1,
+      "dependedOnBy": []
+    },
+    {
+      "name": "dil_sandbox",
+      "files": 38,
+      "bytes": 135815,
+      "assets": [],
+      "requires": 64,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_finance",
+        "dil_charts",
+        "dil_compiler",
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "chatgpt_wallet_approval",
+      "files": 203,
+      "bytes": 135751,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 308
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 5762
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 6706
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 6685
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 7077
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 7446
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 6300
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 6339
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 6355
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 6187
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 6340
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 7104
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 6159
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 6340
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 6318
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 6168
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 6232
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 6389
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 6392
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 7280
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 7443
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 6326
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 6454
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 6944
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 6254
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 6323
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 6377
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 6332
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 7818
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 6932
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 7677
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 6258
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 6378
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 6356
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 6931
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 7955
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 7073
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 7330
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 6243
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 8060
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 6209
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 6273
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 7441
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 6365
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 6290
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 6290
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 6357
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 6965
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 6364
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 6305
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 6359
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 6311
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 6911
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 6250
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 6271
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 7890
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 7601
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 7378
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 6374
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 6301
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 7003
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 6848
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 6482
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 6128
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 6122
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 6129
+        }
+      ],
+      "requires": 46,
+      "unresolved": 1,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_finance_accounts",
+      "files": 201,
+      "bytes": 133552,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 44
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 11663
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 20660
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 20645
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 20964
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 22010
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 19588
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 19769
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 19606
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 19544
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 19657
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 21566
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 19378
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 19750
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 19626
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 19462
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 19541
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 19929
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 19758
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 22206
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 21714
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 19625
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 19803
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 20915
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 19478
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 19743
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 19828
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 19887
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 22393
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 20806
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 22460
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 19583
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 19672
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 19662
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 21008
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 22912
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 20789
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 21893
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 19575
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 22982
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 19542
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 19676
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 21755
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 19670
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 19768
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 19706
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 19599
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 21141
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 19678
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 19623
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 19748
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 19704
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 20920
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 19573
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 19801
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 23029
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 22242
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 21916
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 19694
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 19556
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 20998
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 20595
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 20087
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 19302
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 19324
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 19327
+        }
+      ],
+      "requires": 39,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_finance_connections"
+      ]
+    },
+    {
+      "name": "code_highlight",
+      "files": 7,
+      "bytes": 121508,
+      "assets": [
+        {
+          "name": "runtime_bundle__THIRD_PARTY_NOTICES.json",
+          "bytes": 18676
+        }
+      ],
+      "requires": 7,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "codex_ui",
+        "dil_code_highlight"
+      ]
+    },
+    {
+      "name": "valdi_rxjs",
+      "files": 235,
+      "bytes": 115602,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 108
+        }
+      ],
+      "requires": 178,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "bridge_observables",
+        "chatgpt_explore_feed",
+        "chatgpt_health",
+        "chatgpt_learning",
+        "chatgpt_services",
+        "chatgpt_shopping",
+        "chatgpt_wallet",
+        "chatgpt_wallet_core",
+        "code_highlight",
+        "codex_api",
+        "codex_core",
+        "codex_feature",
+        "codex_logging",
+        "codex_ui",
+        "custom_instructions_ui",
+        "dil_code_highlight",
+        "dil_core",
+        "dil_widgets",
+        "memory_settings_ui",
+        "oai_attachments",
+        "oai_authentication_session",
+        "oai_conversation",
+        "oai_file_picker",
+        "personalization_settings_ui",
+        "valdi_ui",
+        "widgets"
+      ]
+    },
+    {
+      "name": "personalization_settings_ui",
+      "files": 205,
+      "bytes": 112550,
+      "assets": [
+        {
+          "name": "src__PersonalizationSettingsScreen.navigation.json",
+          "bytes": 295
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 10130
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 9819
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 10587
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 11575
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 9127
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 9219
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 9102
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 9006
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 9187
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 10820
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 8833
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 9170
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 9184
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 8890
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 8989
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 9359
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 9328
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 11190
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 11196
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 9112
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 9314
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 10776
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 9020
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 9048
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 9106
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 9467
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 11659
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 10446
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 12038
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 9323
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 9124
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 9075
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 10639
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 12529
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 10375
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 11488
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 9044
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 12772
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 8936
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 9188
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 11588
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 9169
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 9265
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 9145
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 9234
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 10510
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 9146
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 9103
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 9173
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 9313
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 10506
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 8990
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 9161
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 12357
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 11927
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 11243
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 9200
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 9181
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 10506
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 10352
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 9451
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 8760
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 8755
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 8735
+        }
+      ],
+      "requires": 90,
+      "unresolved": 1,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_shopping",
+      "files": 218,
+      "bytes": 112252,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 72
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 216059
+        },
+        {
+          "name": "src__ShoppingNavigationRoot.navigation.json",
+          "bytes": 136
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 3403
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 3352
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 3536
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 3852
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 3038
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 3135
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 3064
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 2989
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 3118
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 3654
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 2953
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 3095
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 3071
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 3013
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 3099
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 3173
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 3177
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 3833
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 3897
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 3042
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 3195
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 3606
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 3022
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 3058
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 3054
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 3224
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 4277
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 3596
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 4261
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 3139
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 3102
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 3125
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 3527
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 4469
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 3649
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 3936
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 3047
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 4491
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 3015
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 3066
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 3943
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 3097
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 3122
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 3116
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 3119
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 3526
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 3105
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 3024
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 3174
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 3126
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 3543
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 3053
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 3086
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 4438
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 4187
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 3868
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 3139
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 3058
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 3523
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 3479
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 3259
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 2976
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 2989
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 2985
+        }
+      ],
+      "requires": 72,
+      "unresolved": 2,
+      "dependedOnBy": []
+    },
+    {
+      "name": "dil_charts",
+      "files": 30,
+      "bytes": 111730,
+      "assets": [],
+      "requires": 45,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "chatgpt_finance_transactions",
+      "files": 196,
+      "bytes": 108604,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 12253
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 12249
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 12427
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 12684
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 11723
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 11758
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 11743
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 11678
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 11758
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 12488
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 11627
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 11736
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 11723
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 11660
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 11735
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 11836
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 11814
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 12843
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 12621
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 11727
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 11830
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 12431
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 11647
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 11689
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 11722
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 11888
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 13103
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 12357
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 13323
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 11717
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 11745
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 11751
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 12396
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 13266
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 12396
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 12665
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 11707
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 13760
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 11691
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 11745
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 12561
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 11747
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 11753
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 11710
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 11815
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 12311
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 11745
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 11718
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 11808
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 11779
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 12306
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 11695
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 11654
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 13505
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 13063
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 12910
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 11866
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 11667
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 12367
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 12166
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 11862
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 11648
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 11640
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 11658
+        }
+      ],
+      "requires": 28,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_services",
+      "files": 19,
+      "bytes": 108533,
+      "assets": [],
+      "requires": 35,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_library",
+        "chatgpt_multiplayer"
+      ]
+    },
+    {
+      "name": "dil_renderer",
+      "files": 41,
+      "bytes": 104100,
+      "assets": [],
+      "requires": 26,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "dil_compiler",
+        "dil_core",
+        "dil_sandbox",
+        "dil_text",
+        "dil_widgets",
+        "oai_conversation"
+      ]
+    },
+    {
+      "name": "memory_settings_ui",
+      "files": 203,
+      "bytes": 85320,
+      "assets": [
+        {
+          "name": "src__MemorySettingsScreen.navigation.json",
+          "bytes": 281
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 8626
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 8114
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 9111
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 10362
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 7304
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 7459
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 7389
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 7180
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 7649
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 9274
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 6983
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 7376
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 7366
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 7230
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 7332
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 7818
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 7737
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 9783
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 10091
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 7326
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 7521
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 9335
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 7214
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 7263
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 7357
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 7982
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 11260
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 8930
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 10706
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 7614
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 7426
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 7392
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 9150
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 11668
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 9011
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 10182
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 7312
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 11841
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 7108
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 7383
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 10253
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 7473
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 7371
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 7340
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 7402
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 8962
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 7327
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 7196
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 7459
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 7449
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 8911
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 7190
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 7341
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 11297
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 10806
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 10048
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 7482
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 7411
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 9206
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 8837
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 7669
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 6900
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 6924
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 6874
+        }
+      ],
+      "requires": 76,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_learning",
+      "files": 203,
+      "bytes": 80677,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 128
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 2883
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 3520
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 3536
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 3566
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 3849
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 3156
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 3204
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 3201
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 3191
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 3254
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 3705
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 3133
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 3195
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 3202
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 3160
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 3201
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 3258
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 3246
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 3830
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 3878
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 3166
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 3218
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 3570
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 3205
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 3194
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 3174
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 3282
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 4082
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 3637
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 4188
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 3211
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 3159
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 3225
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 3572
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 4091
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 3662
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 3929
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 3226
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 4370
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 3150
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 3171
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 3856
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 3176
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 3229
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 3206
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 3238
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 3512
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 3180
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 3186
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 3299
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 3216
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 3506
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 3200
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 3200
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 4274
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 4142
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 4029
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 3264
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 3208
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 3535
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 3521
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 3371
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 3122
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 3125
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 3131
+        }
+      ],
+      "requires": 39,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_maps",
+      "files": 204,
+      "bytes": 74359,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 4179
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 4077
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 4192
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 4344
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 3795
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 3755
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 3786
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 3697
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 3783
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 4262
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 3646
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 3757
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 3747
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 3761
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 3788
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 3850
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 3836
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 4394
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 4427
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 3781
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 3851
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 4223
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 3746
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 3772
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 3768
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 3881
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 4744
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 4289
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 4676
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 3875
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 3898
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 3864
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 4229
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 4728
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 4294
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 4434
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 3761
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 4954
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 3713
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 3750
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 4397
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 3826
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 3771
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 3768
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 3828
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 4233
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 3824
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 3755
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 3816
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 3838
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 4118
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 3747
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 3767
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 4985
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 4732
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 4275
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 3824
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 3836
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 4250
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 4097
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 3996
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 3726
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 3776
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 3769
+        }
+      ],
+      "requires": 28,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_commerce_reporting",
+      "files": 198,
+      "bytes": 73509,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 7910
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 7581
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 8414
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 9381
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 7031
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 7041
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 7132
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 6964
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 7179
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 8517
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 6770
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 7074
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 6964
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 6851
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 6940
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 7108
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 7119
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 9220
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 9363
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 7015
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 7182
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 8414
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 6966
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 7131
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 6988
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 7319
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 9996
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 8179
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 10024
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 7069
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 7085
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 7028
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 8376
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 10576
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 8597
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 9489
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 7026
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 10874
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 6954
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 7009
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 9112
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 7093
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 7015
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 6985
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 7100
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 8377
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 7118
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 6989
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 7269
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 7119
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 8222
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 7091
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 6896
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 10615
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 9851
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 9045
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 7105
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 7015
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 8428
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 8047
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 7416
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 6675
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 6666
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 6681
+        }
+      ],
+      "requires": 31,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "custom_instructions_ui",
+      "files": 200,
+      "bytes": 69836,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 2793
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 2669
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 2935
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 3274
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 2462
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 2529
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 2476
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 2504
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 2557
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 3052
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 2422
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 2527
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 2505
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 2480
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 2512
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 2638
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 2642
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 3313
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 3340
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 2485
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 2597
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 3034
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 2502
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 2517
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 2514
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 2571
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 3469
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 2956
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 3372
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 2589
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 2566
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 2487
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 2921
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 3690
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 2972
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 3317
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 2482
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 3843
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 2453
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 2505
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 3312
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 2498
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 2561
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 2551
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 2548
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 3007
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 2494
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 2443
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 2532
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 2536
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 2866
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 2481
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 2482
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 3685
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 3505
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 3364
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 2546
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 2539
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 2907
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 2875
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 2603
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 2384
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 2390
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 2411
+        }
+      ],
+      "requires": 30,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "memory_settings_ui",
+        "personalization_settings_ui"
+      ]
+    },
+    {
+      "name": "chatgpt_library",
+      "files": 4,
+      "bytes": 64244,
+      "assets": [],
+      "requires": 25,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_beacon_artwork",
+      "files": 201,
+      "bytes": 63246,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 68
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 1031
+        },
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 664
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 607
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 683
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 786
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 588
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 595
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 592
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 595
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 593
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 749
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 578
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 586
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 583
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 581
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 587
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 619
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 612
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 778
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 751
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 583
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 633
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 683
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 591
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 590
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 588
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 659
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 796
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 688
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 806
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 628
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 642
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 587
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 708
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 824
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 691
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 780
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 588
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 862
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 604
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 607
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 759
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 587
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 620
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 583
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 600
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 673
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 596
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 582
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 616
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 594
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 666
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 603
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 599
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 844
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 876
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 768
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 608
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 599
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 692
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 697
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 636
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 589
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 583
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 586
+        }
+      ],
+      "requires": 21,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "markdown",
+      "files": 8,
+      "bytes": 62025,
+      "assets": [],
+      "requires": 5,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_maps",
+        "chatgpt_services",
+        "chatgpt_subscription_pricing",
+        "codex_ui",
+        "dil_text",
+        "dil_widgets",
+        "oai_conversation"
+      ]
+    },
+    {
+      "name": "dil_compiler",
+      "files": 36,
+      "bytes": 59599,
+      "assets": [],
+      "requires": 48,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "dil_core",
+        "dil_text",
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "chatgpt_wallet_strings",
+      "files": 195,
+      "bytes": 56179,
+      "assets": [
+        {
+          "name": "strings__strings-am.json",
+          "bytes": 38681
+        },
+        {
+          "name": "strings__strings-ar.json",
+          "bytes": 38275
+        },
+        {
+          "name": "strings__strings-bg.json",
+          "bytes": 40409
+        },
+        {
+          "name": "strings__strings-bn.json",
+          "bytes": 45744
+        },
+        {
+          "name": "strings__strings-bs.json",
+          "bytes": 34903
+        },
+        {
+          "name": "strings__strings-ca.json",
+          "bytes": 35449
+        },
+        {
+          "name": "strings__strings-cs.json",
+          "bytes": 35151
+        },
+        {
+          "name": "strings__strings-da.json",
+          "bytes": 34617
+        },
+        {
+          "name": "strings__strings-de.json",
+          "bytes": 35616
+        },
+        {
+          "name": "strings__strings-el.json",
+          "bytes": 42303
+        },
+        {
+          "name": "strings__strings-en.json",
+          "bytes": 33919
+        },
+        {
+          "name": "strings__strings-es-ES.json",
+          "bytes": 35205
+        },
+        {
+          "name": "strings__strings-es.json",
+          "bytes": 35291
+        },
+        {
+          "name": "strings__strings-et.json",
+          "bytes": 34671
+        },
+        {
+          "name": "strings__strings-fi.json",
+          "bytes": 35032
+        },
+        {
+          "name": "strings__strings-fr-CA.json",
+          "bytes": 35886
+        },
+        {
+          "name": "strings__strings-fr.json",
+          "bytes": 35827
+        },
+        {
+          "name": "strings__strings-gu.json",
+          "bytes": 44470
+        },
+        {
+          "name": "strings__strings-hi.json",
+          "bytes": 44735
+        },
+        {
+          "name": "strings__strings-hr.json",
+          "bytes": 35206
+        },
+        {
+          "name": "strings__strings-hu.json",
+          "bytes": 35892
+        },
+        {
+          "name": "strings__strings-hy.json",
+          "bytes": 40136
+        },
+        {
+          "name": "strings__strings-id-ID.json",
+          "bytes": 34730
+        },
+        {
+          "name": "strings__strings-is.json",
+          "bytes": 35487
+        },
+        {
+          "name": "strings__strings-it.json",
+          "bytes": 35266
+        },
+        {
+          "name": "strings__strings-ja.json",
+          "bytes": 37768
+        },
+        {
+          "name": "strings__strings-ka.json",
+          "bytes": 45966
+        },
+        {
+          "name": "strings__strings-kk.json",
+          "bytes": 40671
+        },
+        {
+          "name": "strings__strings-kn.json",
+          "bytes": 46818
+        },
+        {
+          "name": "strings__strings-ko.json",
+          "bytes": 36035
+        },
+        {
+          "name": "strings__strings-lt.json",
+          "bytes": 35748
+        },
+        {
+          "name": "strings__strings-lv.json",
+          "bytes": 35008
+        },
+        {
+          "name": "strings__strings-mk.json",
+          "bytes": 40732
+        },
+        {
+          "name": "strings__strings-ml.json",
+          "bytes": 48126
+        },
+        {
+          "name": "strings__strings-mn.json",
+          "bytes": 40150
+        },
+        {
+          "name": "strings__strings-mr.json",
+          "bytes": 44188
+        },
+        {
+          "name": "strings__strings-ms.json",
+          "bytes": 34765
+        },
+        {
+          "name": "strings__strings-my.json",
+          "bytes": 48873
+        },
+        {
+          "name": "strings__strings-nb.json",
+          "bytes": 34812
+        },
+        {
+          "name": "strings__strings-nl.json",
+          "bytes": 35038
+        },
+        {
+          "name": "strings__strings-pa.json",
+          "bytes": 43840
+        },
+        {
+          "name": "strings__strings-pl.json",
+          "bytes": 35116
+        },
+        {
+          "name": "strings__strings-pt-PT.json",
+          "bytes": 35407
+        },
+        {
+          "name": "strings__strings-pt.json",
+          "bytes": 35290
+        },
+        {
+          "name": "strings__strings-ro.json",
+          "bytes": 35264
+        },
+        {
+          "name": "strings__strings-ru.json",
+          "bytes": 40314
+        },
+        {
+          "name": "strings__strings-sk.json",
+          "bytes": 35128
+        },
+        {
+          "name": "strings__strings-sl.json",
+          "bytes": 34983
+        },
+        {
+          "name": "strings__strings-so.json",
+          "bytes": 35522
+        },
+        {
+          "name": "strings__strings-sq.json",
+          "bytes": 35280
+        },
+        {
+          "name": "strings__strings-sr.json",
+          "bytes": 40131
+        },
+        {
+          "name": "strings__strings-sv.json",
+          "bytes": 35010
+        },
+        {
+          "name": "strings__strings-sw.json",
+          "bytes": 34881
+        },
+        {
+          "name": "strings__strings-ta.json",
+          "bytes": 48778
+        },
+        {
+          "name": "strings__strings-te.json",
+          "bytes": 46699
+        },
+        {
+          "name": "strings__strings-th.json",
+          "bytes": 43680
+        },
+        {
+          "name": "strings__strings-tl.json",
+          "bytes": 35281
+        },
+        {
+          "name": "strings__strings-tr.json",
+          "bytes": 34824
+        },
+        {
+          "name": "strings__strings-uk.json",
+          "bytes": 40631
+        },
+        {
+          "name": "strings__strings-ur.json",
+          "bytes": 39624
+        },
+        {
+          "name": "strings__strings-vi.json",
+          "bytes": 36018
+        },
+        {
+          "name": "strings__strings-zh-Hans.json",
+          "bytes": 34171
+        },
+        {
+          "name": "strings__strings-zh-Hant.json",
+          "bytes": 34298
+        },
+        {
+          "name": "strings__strings-zh-HK.json",
+          "bytes": 34265
+        }
+      ],
+      "requires": 4,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_wallet",
+        "chatgpt_wallet_core"
+      ]
+    },
+    {
+      "name": "oai_integration_fixtures",
+      "files": 11,
+      "bytes": 54761,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 48
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 238
+        }
+      ],
+      "requires": 32,
+      "unresolved": 1,
+      "dependedOnBy": []
+    },
+    {
+      "name": "olympic_records",
+      "files": 2,
+      "bytes": 45291,
+      "assets": [],
+      "requires": 11,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_health"
+      ]
+    },
+    {
+      "name": "foundation",
+      "files": 43,
+      "bytes": 43605,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 173
+        }
+      ],
+      "requires": 8,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "chatgpt_finance_connections",
+        "chatgpt_health",
+        "chatgpt_multiplayer",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet_core",
+        "codex_core",
+        "codex_ui",
+        "dil_sandbox",
+        "dil_widgets",
+        "valdi_navigation",
+        "widgets"
+      ]
+    },
+    {
+      "name": "oai_authentication_session",
+      "files": 8,
+      "bytes": 41161,
+      "assets": [],
+      "requires": 22,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_services",
+        "codex_feature",
+        "oai_ui"
+      ]
+    },
+    {
+      "name": "codex_feature",
+      "files": 18,
+      "bytes": 38459,
+      "assets": [],
+      "requires": 87,
+      "unresolved": 2,
+      "dependedOnBy": []
+    },
+    {
+      "name": "chatgpt_ads",
+      "files": 2,
+      "bytes": 33193,
+      "assets": [],
+      "requires": 18,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_core",
+      "files": 7,
+      "bytes": 33069,
+      "assets": [],
+      "requires": 9,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_ads",
+        "chatgpt_beacon_artwork",
+        "chatgpt_commerce_reporting",
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_finance",
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_finance_transactions",
+        "chatgpt_global_search",
+        "chatgpt_health",
+        "chatgpt_health_preview",
+        "chatgpt_learning",
+        "chatgpt_library",
+        "chatgpt_maps",
+        "chatgpt_shopping",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "codex_feature",
+        "codex_ui",
+        "dil_core",
+        "dil_text",
+        "memory_settings_ui",
+        "oai_conversation",
+        "oai_integration_fixtures",
+        "oai_reasoning",
+        "oai_ui",
+        "oai_web_launcher",
+        "olympic_connections",
+        "olympic_records",
+        "personalization_settings_ui",
+        "settings_text_editor"
+      ]
+    },
+    {
+      "name": "oai_platform_services",
+      "files": 27,
+      "bytes": 32153,
+      "assets": [],
+      "requires": 15,
+      "unresolved": 2,
+      "dependedOnBy": [
+        "chatgpt_commerce_reporting",
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_finance",
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_global_search",
+        "chatgpt_health",
+        "chatgpt_learning",
+        "chatgpt_multiplayer",
+        "chatgpt_services",
+        "chatgpt_shopping",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet_approval",
+        "chatgpt_wallet_core",
+        "codex_feature",
+        "codex_ui",
+        "custom_instructions_ui",
+        "dil_widgets",
+        "memory_settings_ui",
+        "oai_authentication_session",
+        "oai_integration_fixtures",
+        "oai_ui",
+        "personalization_settings_ui"
+      ]
+    },
+    {
+      "name": "cel",
+      "files": 16,
+      "bytes": 30902,
+      "assets": [],
+      "requires": 17,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "dil_cel",
+        "dil_compiler",
+        "dil_core",
+        "dil_text",
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "dil_cel",
+      "files": 15,
+      "bytes": 29346,
+      "assets": [],
+      "requires": 23,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "dil_compiler",
+        "dil_core",
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "chatgpt_global_search",
+      "files": 4,
+      "bytes": 27778,
+      "assets": [],
+      "requires": 18,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "codex_protocol",
+      "files": 373,
+      "bytes": 25737,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "valdi_octane",
+      "files": 17,
+      "bytes": 24566,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 1622
+        }
+      ],
+      "requires": 14,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "dil_charts",
+        "latex",
+        "lottie"
+      ]
+    },
+    {
+      "name": "codex_api",
+      "files": 40,
+      "bytes": 24428,
+      "assets": [],
+      "requires": 8,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core",
+        "codex_feature",
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "oai_reasoning",
+      "files": 6,
+      "bytes": 24166,
+      "assets": [],
+      "requires": 17,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "oai_conversation"
+      ]
+    },
+    {
+      "name": "valdi_navigation",
+      "files": 11,
+      "bytes": 23537,
+      "assets": [],
+      "requires": 20,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_health",
+        "chatgpt_shopping",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "codex_ui",
+        "custom_instructions_ui",
+        "memory_settings_ui",
+        "oai_conversation",
+        "oai_integration_fixtures",
+        "oai_ui",
+        "oai_web_launcher",
+        "personalization_settings_ui"
+      ]
+    },
+    {
+      "name": "olympic_connections",
+      "files": 2,
+      "bytes": 22459,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 68
+        }
+      ],
+      "requires": 12,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "native_menu",
+      "files": 9,
+      "bytes": 19186,
+      "assets": [],
+      "requires": 12,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_health",
+        "chatgpt_maps",
+        "chatgpt_wallet",
+        "codex_ui",
+        "dil_widgets",
+        "oai_conversation",
+        "oai_ui",
+        "olympic_connections"
+      ]
+    },
+    {
+      "name": "latex",
+      "files": 13,
+      "bytes": 17875,
+      "assets": [],
+      "requires": 25,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "dil_text"
+      ]
+    },
+    {
+      "name": "coreutils",
+      "files": 13,
+      "bytes": 15663,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 178
+        }
+      ],
+      "requires": 4,
+      "unresolved": 2,
+      "dependedOnBy": [
+        "chatgpt_multiplayer",
+        "chatgpt_services",
+        "chatgpt_shopping",
+        "chatgpt_wallet_approval",
+        "codex_core",
+        "codex_feature",
+        "codex_logging",
+        "codex_ui",
+        "dil_charts",
+        "dil_compiler",
+        "dil_text",
+        "dil_widgets",
+        "latex",
+        "lottie",
+        "math_renderer",
+        "oai_authentication_session",
+        "oai_conversation",
+        "oai_integration_fixtures",
+        "oai_platform_services",
+        "oai_ui",
+        "oai_web_launcher",
+        "source_map",
+        "svg",
+        "valdi_core",
+        "valdi_http",
+        "valdi_navigation",
+        "valdi_platform_browser",
+        "visualization_renderer",
+        "widgets",
+        "worker"
+      ]
+    },
+    {
+      "name": "valdi_http",
+      "files": 6,
+      "bytes": 13930,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 932
+        }
+      ],
+      "requires": 10,
+      "unresolved": 3,
+      "dependedOnBy": [
+        "chatgpt_services",
+        "chatgpt_shopping",
+        "codex_ui",
+        "dil_widgets",
+        "oai_authentication_session"
+      ]
+    },
+    {
+      "name": "worker",
+      "files": 15,
+      "bytes": 13415,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 173
+        }
+      ],
+      "requires": 12,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "code_highlight",
+        "codex_ui",
+        "collaborative_editor",
+        "dil_sandbox"
+      ]
+    },
+    {
+      "name": "chatgpt_health_preview",
+      "files": 3,
+      "bytes": 11607,
+      "assets": [],
+      "requires": 13,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "settings_text_editor",
+      "files": 2,
+      "bytes": 9335,
+      "assets": [],
+      "requires": 13,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "custom_instructions_ui"
+      ]
+    },
+    {
+      "name": "json_patch",
+      "files": 4,
+      "bytes": 8647,
+      "assets": [],
+      "requires": 2,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "dil_compiler"
+      ]
+    },
+    {
+      "name": "codex_logging",
+      "files": 3,
+      "bytes": 8460,
+      "assets": [],
+      "requires": 5,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core",
+        "codex_feature",
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "oai_web_launcher",
+      "files": 3,
+      "bytes": 6773,
+      "assets": [],
+      "requires": 17,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "oai_integration_fixtures"
+      ]
+    },
+    {
+      "name": "svg",
+      "files": 3,
+      "bytes": 6165,
+      "assets": [],
+      "requires": 7,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_ui",
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "oai_websocket",
+      "files": 3,
+      "bytes": 5885,
+      "assets": [],
+      "requires": 5,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "codex_core",
+        "oai_authentication_transport",
+        "oai_platform_services"
+      ]
+    },
+    {
+      "name": "oai_attachments",
+      "files": 2,
+      "bytes": 5800,
+      "assets": [],
+      "requires": 8,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core",
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "valdi_test_utils",
+      "files": 3,
+      "bytes": 5728,
+      "assets": [],
+      "requires": 5,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "math_renderer",
+      "files": 3,
+      "bytes": 5607,
+      "assets": [],
+      "requires": 6,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "latex"
+      ]
+    },
+    {
+      "name": "source_map",
+      "files": 3,
+      "bytes": 5158,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 174
+        }
+      ],
+      "requires": 6,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "valdi_core"
+      ]
+    },
+    {
+      "name": "oai_file_picker",
+      "files": 8,
+      "bytes": 4887,
+      "assets": [],
+      "requires": 4,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_services",
+        "codex_core",
+        "oai_attachments",
+        "oai_conversation"
+      ]
+    },
+    {
+      "name": "drawing",
+      "files": 4,
+      "bytes": 4727,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 1257
+        }
+      ],
+      "requires": 9,
+      "unresolved": 4,
+      "dependedOnBy": [
+        "chatgpt_subscription_pricing"
+      ]
+    },
+    {
+      "name": "bridge_observables",
+      "files": 12,
+      "bytes": 4325,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 173
+        }
+      ],
+      "requires": 12,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_commerce_reporting",
+        "chatgpt_explore_feed",
+        "chatgpt_health",
+        "chatgpt_services",
+        "chatgpt_shopping",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet",
+        "chatgpt_wallet_core",
+        "codex_core",
+        "codex_feature",
+        "codex_ui",
+        "collaborative_editor",
+        "oai_file_picker",
+        "oai_platform_services",
+        "personalization_settings_ui",
+        "valdi_ui"
+      ]
+    },
+    {
+      "name": "client_sql",
+      "files": 2,
+      "bytes": 4111,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 173
+        }
+      ],
+      "requires": 2,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "codex_core",
+        "collaborative_editor"
+      ]
+    },
+    {
+      "name": "dil_code_highlight",
+      "files": 1,
+      "bytes": 3820,
+      "assets": [],
+      "requires": 9,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "lottie",
+      "files": 5,
+      "bytes": 2626,
+      "assets": [],
+      "requires": 8,
+      "unresolved": 1,
+      "dependedOnBy": []
+    },
+    {
+      "name": "persistence",
+      "files": 1,
+      "bytes": 2471,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 1159
+        }
+      ],
+      "requires": 3,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "chatgpt_explore_feed",
+        "codex_core",
+        "codex_feature",
+        "oai_authentication_session"
+      ]
+    },
+    {
+      "name": "dil_math",
+      "files": 1,
+      "bytes": 2252,
+      "assets": [],
+      "requires": 2,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "latex"
+      ]
+    },
+    {
+      "name": "chatgpt_application",
+      "files": 2,
+      "bytes": 2145,
+      "assets": [],
+      "requires": 4,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "chatgpt_health",
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "oai_tracing",
+      "files": 2,
+      "bytes": 2004,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core",
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "valdi_platform_alert",
+      "files": 1,
+      "bytes": 2004,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 155
+        }
+      ],
+      "requires": 4,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "chatgpt_health",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "codex_ui",
+        "custom_instructions_ui",
+        "memory_settings_ui",
+        "oai_integration_fixtures",
+        "personalization_settings_ui"
+      ]
+    },
+    {
+      "name": "oai_logging",
+      "files": 2,
+      "bytes": 1870,
+      "assets": [],
+      "requires": 3,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "codex_feature",
+        "codex_logging"
+      ]
+    },
+    {
+      "name": "oai_metrics_service",
+      "files": 2,
+      "bytes": 1807,
+      "assets": [],
+      "requires": 2,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "chatgpt_finance_connections",
+        "dil_widgets",
+        "latex"
+      ]
+    },
+    {
+      "name": "mobile_file_saver",
+      "files": 2,
+      "bytes": 1578,
+      "assets": [],
+      "requires": 4,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "codex_ui",
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "audio_player",
+      "files": 1,
+      "bytes": 1453,
+      "assets": [],
+      "requires": 1,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "dil_widgets"
+      ]
+    },
+    {
+      "name": "chatgpt_subscription_pricing_artwork",
+      "files": 6,
+      "bytes": 1417,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 108
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 4544
+        },
+        {
+          "name": "res__raw__cancellation_keep_background.webp",
+          "bytes": 8064
+        },
+        {
+          "name": "res__raw__cancellation_usage_landscape.webp",
+          "bytes": 15764
+        },
+        {
+          "name": "res__raw__cancellation_usage_portrait.webp",
+          "bytes": 28286
+        },
+        {
+          "name": "res__raw__retention_hero_background.webp",
+          "bytes": 13704
+        },
+        {
+          "name": "res__raw__trial_intro.jpg",
+          "bytes": 19776
+        }
+      ],
+      "requires": 1,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_subscription_pricing"
+      ]
+    },
+    {
+      "name": "oai_authentication_transport",
+      "files": 2,
+      "bytes": 1320,
+      "assets": [],
+      "requires": 1,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_feature"
+      ]
+    },
+    {
+      "name": "valdi_runtime_bindings",
+      "files": 19,
+      "bytes": 1311,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 492
+        }
+      ],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_background_execution",
+      "files": 1,
+      "bytes": 1261,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core"
+      ]
+    },
+    {
+      "name": "codewalk_protocol",
+      "files": 1,
+      "bytes": 1218,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core",
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "valdi_ui_theme",
+      "files": 1,
+      "bytes": 1205,
+      "assets": [],
+      "requires": 3,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_ui",
+        "memory_settings_ui",
+        "native_menu",
+        "oai_conversation",
+        "oai_core",
+        "oai_ui",
+        "personalization_settings_ui",
+        "valdi_ui"
+      ]
+    },
+    {
+      "name": "oai_qr_scanner",
+      "files": 2,
+      "bytes": 1073,
+      "assets": [],
+      "requires": 3,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_ui"
+      ]
+    },
+    {
+      "name": "valdi_platform_browser",
+      "files": 1,
+      "bytes": 886,
+      "assets": [],
+      "requires": 4,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_health",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet_approval",
+        "codex_ui",
+        "dil_widgets",
+        "memory_settings_ui",
+        "oai_web_launcher",
+        "personalization_settings_ui"
+      ]
+    },
+    {
+      "name": "dil_icon_assets",
+      "files": 2,
+      "bytes": 884,
+      "assets": [
+        {
+          "name": "res.assetcatalog",
+          "bytes": 84424
+        },
+        {
+          "name": "res.assetpackage",
+          "bytes": 429488
+        }
+      ],
+      "requires": 2,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_ads",
+        "chatgpt_commerce_reporting",
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_finance",
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_finance_transactions",
+        "chatgpt_health",
+        "chatgpt_learning",
+        "chatgpt_library",
+        "chatgpt_maps",
+        "chatgpt_shopping",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "codex_feature",
+        "codex_ui",
+        "dil_text",
+        "dil_widgets",
+        "memory_settings_ui",
+        "oai_conversation",
+        "oai_reasoning",
+        "olympic_records",
+        "personalization_settings_ui",
+        "settings_text_editor"
+      ]
+    },
+    {
+      "name": "oai_voice_service",
+      "files": 3,
+      "bytes": 878,
+      "assets": [],
+      "requires": 1,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "dil_widgets",
+        "oai_conversation",
+        "oai_platform_services"
+      ]
+    },
+    {
+      "name": "olympic_health_home",
+      "files": 1,
+      "bytes": 695,
+      "assets": [],
+      "requires": 3,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_reasoning_api",
+      "files": 1,
+      "bytes": 651,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_services",
+        "codex_ui",
+        "oai_reasoning"
+      ]
+    },
+    {
+      "name": "oai_notifications",
+      "files": 1,
+      "bytes": 626,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_feature"
+      ]
+    },
+    {
+      "name": "oai_authentication",
+      "files": 3,
+      "bytes": 607,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core",
+        "oai_authentication_session",
+        "oai_platform_services"
+      ]
+    },
+    {
+      "name": "olympic_analytics",
+      "files": 1,
+      "bytes": 549,
+      "assets": [],
+      "requires": 1,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "olympic_connections",
+        "olympic_health_home",
+        "olympic_records"
+      ]
+    },
+    {
+      "name": "oai_celsius",
+      "files": 1,
+      "bytes": 530,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_crypto",
+      "files": 1,
+      "bytes": 529,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "codex_core",
+        "codex_feature"
+      ]
+    },
+    {
+      "name": "valdi_tsx",
+      "files": 3,
+      "bytes": 529,
+      "assets": [
+        {
+          "name": "tsconfig.json",
+          "bytes": 178
+        }
+      ],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "chatgpt_ads",
+        "chatgpt_application",
+        "chatgpt_beacon_artwork",
+        "chatgpt_explore_feed",
+        "chatgpt_family",
+        "chatgpt_finance",
+        "chatgpt_finance_accounts",
+        "chatgpt_finance_connections",
+        "chatgpt_finance_transactions",
+        "chatgpt_health",
+        "chatgpt_learning",
+        "chatgpt_multiplayer",
+        "chatgpt_services",
+        "chatgpt_shopping",
+        "chatgpt_subscription_pricing",
+        "chatgpt_wallet",
+        "chatgpt_wallet_approval",
+        "chatgpt_wallet_core",
+        "codex_core",
+        "codex_feature",
+        "codex_logging",
+        "codex_ui",
+        "collaborative_editor",
+        "coreutils",
+        "dil_charts",
+        "dil_compiler",
+        "dil_core",
+        "dil_sandbox",
+        "dil_text",
+        "dil_widgets",
+        "drawing",
+        "latex",
+        "lottie",
+        "math_renderer",
+        "memory_settings_ui",
+        "mobile_file_saver",
+        "native_menu",
+        "oai_attachments",
+        "oai_authentication_session",
+        "oai_conversation",
+        "oai_file_picker",
+        "oai_integration_fixtures",
+        "oai_logging",
+        "oai_platform_services",
+        "oai_ui",
+        "oai_voice_service",
+        "oai_websocket",
+        "personalization_settings_ui",
+        "valdi_core",
+        "valdi_navigation",
+        "valdi_octane",
+        "valdi_platform_alert",
+        "valdi_platform_browser",
+        "valdi_ui",
+        "widgets"
+      ]
+    },
+    {
+      "name": "ecosystem_instrumentation",
+      "files": 1,
+      "bytes": 245,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": [
+        "olympic_analytics"
+      ]
+    },
+    {
+      "name": "valdi_webview",
+      "files": 1,
+      "bytes": 229,
+      "assets": [],
+      "requires": 1,
+      "unresolved": 1,
+      "dependedOnBy": [
+        "oai_web_launcher"
+      ]
+    },
+    {
+      "name": "address_autocomplete",
+      "files": 1,
+      "bytes": 69,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_data_sources",
+      "files": 1,
+      "bytes": 69,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_device_integrity",
+      "files": 1,
+      "bytes": 69,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "oai_location_service",
+      "files": 1,
+      "bytes": 69,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "valdi_module_updates",
+      "files": 1,
+      "bytes": 69,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    },
+    {
+      "name": "valdi_root_safe_area",
+      "files": 1,
+      "bytes": 69,
+      "assets": [],
+      "requires": 0,
+      "unresolved": 0,
+      "dependedOnBy": []
+    }
+  ]
+}

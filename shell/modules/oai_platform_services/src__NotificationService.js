@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.getNotificationService=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics");function i(i){if((0,e.isVersionAtLeast)(475))return i?.notificationService}exports.getNotificationService=i;

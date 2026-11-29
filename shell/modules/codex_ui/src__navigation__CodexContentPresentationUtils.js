@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.canReorderCodexSidebar=void 0;const e=require("valdi_ui/src/Platform");function r(r){return!0===r?.canReorderProjects&&(0,e.supportsNativeIOSListReordering)()}exports.canReorderCodexSidebar=r;

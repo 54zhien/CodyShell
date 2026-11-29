@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexCloudHomeEmptyState=void 0,function(e){e[e.Loading=0]="Loading",e[e.Failed=1]="Failed",e[e.NoEnvironments=2]="NoEnvironments",e[e.Welcome=3]="Welcome",e[e.WelcomeWithEnvironments=4]="WelcomeWithEnvironments",e[e.NoTasks=5]="NoTasks"}(e||(exports.CodexCloudHomeEmptyState=e={}));

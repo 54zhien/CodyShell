@@ -1,0 +1,1 @@
+"use strict";function e(e){return/(?:^|\/)\.codex-review\/reviewer\/workspaces-v2\/[0-9a-f]{64}$/.test(e)}Object.defineProperty(exports,"__esModule",{value:!0}),exports.isDefaultCodeWalkReviewWorkspace=void 0,exports.isDefaultCodeWalkReviewWorkspace=e;

@@ -1,0 +1,477 @@
+[
+  {
+    "name": "address_autocomplete",
+    "files": 1,
+    "bytes": 133
+  },
+  {
+    "name": "audio_player",
+    "files": 1,
+    "bytes": 1517
+  },
+  {
+    "name": "bridge_observables",
+    "files": 12,
+    "bytes": 4562
+  },
+  {
+    "name": "cel",
+    "files": 16,
+    "bytes": 30966
+  },
+  {
+    "name": "chatgpt_application",
+    "files": 2,
+    "bytes": 2209
+  },
+  {
+    "name": "chatgpt_global_search",
+    "files": 4,
+    "bytes": 27842
+  },
+  {
+    "name": "chatgpt_library",
+    "files": 4,
+    "bytes": 64308
+  },
+  {
+    "name": "chatgpt_services",
+    "files": 19,
+    "bytes": 108597
+  },
+  {
+    "name": "client_sql",
+    "files": 2,
+    "bytes": 4348
+  },
+  {
+    "name": "code_highlight",
+    "files": 7,
+    "bytes": 140248
+  },
+  {
+    "name": "codewalk_protocol",
+    "files": 1,
+    "bytes": 1282
+  },
+  {
+    "name": "codex_api",
+    "files": 40,
+    "bytes": 24492
+  },
+  {
+    "name": "codex_core",
+    "files": 345,
+    "bytes": 1406166
+  },
+  {
+    "name": "codex_feature",
+    "files": 18,
+    "bytes": 38523
+  },
+  {
+    "name": "codex_logging",
+    "files": 3,
+    "bytes": 8524
+  },
+  {
+    "name": "codex_protocol",
+    "files": 373,
+    "bytes": 25801
+  },
+  {
+    "name": "codex_ui",
+    "files": 359,
+    "bytes": 3759749
+  },
+  {
+    "name": "collaborative_editor",
+    "files": 36,
+    "bytes": 777684
+  },
+  {
+    "name": "coreutils",
+    "files": 13,
+    "bytes": 15905
+  },
+  {
+    "name": "custom_instructions_ui",
+    "files": 200,
+    "bytes": 246892
+  },
+  {
+    "name": "dil_cel",
+    "files": 15,
+    "bytes": 29410
+  },
+  {
+    "name": "dil_charts",
+    "files": 30,
+    "bytes": 111794
+  },
+  {
+    "name": "dil_code_highlight",
+    "files": 1,
+    "bytes": 3884
+  },
+  {
+    "name": "dil_compiler",
+    "files": 36,
+    "bytes": 59663
+  },
+  {
+    "name": "dil_core",
+    "files": 236,
+    "bytes": 209547
+  },
+  {
+    "name": "dil_generated_components",
+    "files": 324,
+    "bytes": 6280503
+  },
+  {
+    "name": "dil_icon_assets",
+    "files": 2,
+    "bytes": 514860
+  },
+  {
+    "name": "dil_math",
+    "files": 1,
+    "bytes": 2316
+  },
+  {
+    "name": "dil_renderer",
+    "files": 41,
+    "bytes": 104164
+  },
+  {
+    "name": "dil_sandbox",
+    "files": 38,
+    "bytes": 135879
+  },
+  {
+    "name": "dil_text",
+    "files": 234,
+    "bytes": 198375
+  },
+  {
+    "name": "dil_widgets",
+    "files": 453,
+    "bytes": 1439895
+  },
+  {
+    "name": "drawing",
+    "files": 4,
+    "bytes": 6048
+  },
+  {
+    "name": "ecosystem_instrumentation",
+    "files": 1,
+    "bytes": 309
+  },
+  {
+    "name": "foundation",
+    "files": 43,
+    "bytes": 43842
+  },
+  {
+    "name": "json_patch",
+    "files": 4,
+    "bytes": 8711
+  },
+  {
+    "name": "latex",
+    "files": 13,
+    "bytes": 17939
+  },
+  {
+    "name": "lottie",
+    "files": 5,
+    "bytes": 2690
+  },
+  {
+    "name": "markdown",
+    "files": 8,
+    "bytes": 62089
+  },
+  {
+    "name": "markdown_diff",
+    "files": 5,
+    "bytes": 326407
+  },
+  {
+    "name": "math_jax",
+    "files": 233,
+    "bytes": 1575179
+  },
+  {
+    "name": "math_renderer",
+    "files": 3,
+    "bytes": 5671
+  },
+  {
+    "name": "memory_settings_ui",
+    "files": 203,
+    "bytes": 615958
+  },
+  {
+    "name": "mobile_file_saver",
+    "files": 2,
+    "bytes": 1642
+  },
+  {
+    "name": "native_menu",
+    "files": 9,
+    "bytes": 19250
+  },
+  {
+    "name": "oai_attachments",
+    "files": 2,
+    "bytes": 5864
+  },
+  {
+    "name": "oai_authentication",
+    "files": 3,
+    "bytes": 671
+  },
+  {
+    "name": "oai_authentication_session",
+    "files": 8,
+    "bytes": 41225
+  },
+  {
+    "name": "oai_authentication_transport",
+    "files": 2,
+    "bytes": 1384
+  },
+  {
+    "name": "oai_background_execution",
+    "files": 1,
+    "bytes": 1325
+  },
+  {
+    "name": "oai_celsius",
+    "files": 1,
+    "bytes": 594
+  },
+  {
+    "name": "oai_conversation",
+    "files": 68,
+    "bytes": 297043
+  },
+  {
+    "name": "oai_core",
+    "files": 7,
+    "bytes": 33133
+  },
+  {
+    "name": "oai_crypto",
+    "files": 1,
+    "bytes": 593
+  },
+  {
+    "name": "oai_data_sources",
+    "files": 1,
+    "bytes": 133
+  },
+  {
+    "name": "oai_device_integrity",
+    "files": 1,
+    "bytes": 133
+  },
+  {
+    "name": "oai_file_picker",
+    "files": 8,
+    "bytes": 4951
+  },
+  {
+    "name": "oai_integration_fixtures",
+    "files": 11,
+    "bytes": 55111
+  },
+  {
+    "name": "oai_location_service",
+    "files": 1,
+    "bytes": 133
+  },
+  {
+    "name": "oai_logging",
+    "files": 2,
+    "bytes": 1934
+  },
+  {
+    "name": "oai_metrics_service",
+    "files": 2,
+    "bytes": 1871
+  },
+  {
+    "name": "oai_notifications",
+    "files": 1,
+    "bytes": 690
+  },
+  {
+    "name": "oai_platform_services",
+    "files": 27,
+    "bytes": 32217
+  },
+  {
+    "name": "oai_qr_scanner",
+    "files": 2,
+    "bytes": 1137
+  },
+  {
+    "name": "oai_reasoning",
+    "files": 6,
+    "bytes": 24230
+  },
+  {
+    "name": "oai_reasoning_api",
+    "files": 1,
+    "bytes": 715
+  },
+  {
+    "name": "oai_tracing",
+    "files": 2,
+    "bytes": 2068
+  },
+  {
+    "name": "oai_ui",
+    "files": 254,
+    "bytes": 359785
+  },
+  {
+    "name": "oai_voice_service",
+    "files": 3,
+    "bytes": 942
+  },
+  {
+    "name": "oai_web_launcher",
+    "files": 3,
+    "bytes": 6837
+  },
+  {
+    "name": "oai_websocket",
+    "files": 3,
+    "bytes": 5949
+  },
+  {
+    "name": "persistence",
+    "files": 1,
+    "bytes": 3694
+  },
+  {
+    "name": "personalization_settings_ui",
+    "files": 205,
+    "bytes": 744869
+  },
+  {
+    "name": "settings_text_editor",
+    "files": 2,
+    "bytes": 9399
+  },
+  {
+    "name": "source_map",
+    "files": 3,
+    "bytes": 5396
+  },
+  {
+    "name": "svg",
+    "files": 3,
+    "bytes": 6229
+  },
+  {
+    "name": "valdi_core",
+    "files": 177,
+    "bytes": 331311
+  },
+  {
+    "name": "valdi_http",
+    "files": 6,
+    "bytes": 14926
+  },
+  {
+    "name": "valdi_module_updates",
+    "files": 1,
+    "bytes": 133
+  },
+  {
+    "name": "valdi_navigation",
+    "files": 11,
+    "bytes": 23601
+  },
+  {
+    "name": "valdi_octane",
+    "files": 17,
+    "bytes": 26252
+  },
+  {
+    "name": "valdi_platform_alert",
+    "files": 1,
+    "bytes": 2223
+  },
+  {
+    "name": "valdi_platform_browser",
+    "files": 1,
+    "bytes": 950
+  },
+  {
+    "name": "valdi_root_safe_area",
+    "files": 1,
+    "bytes": 133
+  },
+  {
+    "name": "valdi_runtime_bindings",
+    "files": 19,
+    "bytes": 1867
+  },
+  {
+    "name": "valdi_rxjs",
+    "files": 235,
+    "bytes": 115774
+  },
+  {
+    "name": "valdi_test_utils",
+    "files": 3,
+    "bytes": 5792
+  },
+  {
+    "name": "valdi_tsx",
+    "files": 3,
+    "bytes": 771
+  },
+  {
+    "name": "valdi_ui",
+    "files": 49,
+    "bytes": 159209
+  },
+  {
+    "name": "valdi_ui_theme",
+    "files": 1,
+    "bytes": 1269
+  },
+  {
+    "name": "valdi_webview",
+    "files": 1,
+    "bytes": 293
+  },
+  {
+    "name": "visualization_renderer",
+    "files": 10,
+    "bytes": 6209403
+  },
+  {
+    "name": "web_platform",
+    "files": 19,
+    "bytes": 407565
+  },
+  {
+    "name": "widgets",
+    "files": 138,
+    "bytes": 305600
+  },
+  {
+    "name": "worker",
+    "files": 15,
+    "bytes": 13652
+  }
+]

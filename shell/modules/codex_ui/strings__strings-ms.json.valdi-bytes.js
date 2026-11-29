@@ -1,0 +1,2 @@
+// Resource SHA256: 07d09d3701973fe271eeafbf01ec54466ab44ad7b444fff2beb40a412338aad8
+exports.default = require('valdi_core/src/Valdi').getModuleFileEntryAsBytes("codex_ui", "strings/strings-ms.json");

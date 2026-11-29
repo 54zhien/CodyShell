@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supportsConicGradients=exports.supportsBoxDecoration=void 0;const s=require("valdi_tsx/src/CompilerIntrinsics");function t(){return(0,s.isVersionAtLeast)(430)}function r(){return(0,s.isVersionAtLeast)(512)}exports.supportsBoxDecoration=t,exports.supportsConicGradients=r;

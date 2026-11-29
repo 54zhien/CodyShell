@@ -1,0 +1,1 @@
+"use strict";var e;function o(e){return"object"==typeof e&&null!=e&&!Array.isArray(e)}Object.defineProperty(exports,"__esModule",{value:!0}),exports.isJsonObject=exports.CodexConnectionReadyState=void 0,function(e){e[e.Connecting=0]="Connecting",e[e.Open=1]="Open",e[e.Closed=2]="Closed"}(e||(exports.CodexConnectionReadyState=e={})),exports.isJsonObject=o;

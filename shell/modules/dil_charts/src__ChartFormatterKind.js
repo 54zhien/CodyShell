@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.ChartFormatterKind=void 0,function(e){e.Callback="callback",e.XAxisLabel="xAxisLabel",e.XAxisOnly="xAxisOnly"}(e||(exports.ChartFormatterKind=e={}));

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.scrollExtentNavigationBarOptions=void 0;const t={backgroundVisibility:0,scrollBehavior:2};function o(o){return o?t:void 0}exports.scrollExtentNavigationBarOptions=o;

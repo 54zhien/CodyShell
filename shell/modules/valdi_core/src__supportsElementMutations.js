@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supportsElementMutations=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics"),t=require("./ValdiRuntimeProvider");function r(){return(0,e.isVersionAtLeast)(420)&&void 0!==(0,t.getValdiRuntime)().createMutationObserver}exports.supportsElementMutations=r;

@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexLocalAuthenticationAvailability=void 0,function(e){e[e.Unresolved=0]="Unresolved",e[e.Unavailable=1]="Unavailable",e[e.FaceID=2]="FaceID",e[e.TouchID=3]="TouchID",e[e.Passcode=4]="Passcode"}(e||(exports.CodexLocalAuthenticationAvailability=e={}));

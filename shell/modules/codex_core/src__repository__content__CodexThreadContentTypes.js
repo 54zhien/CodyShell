@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexThreadContentFailureKind=void 0,function(e){e[e.SnapshotLimit=0]="SnapshotLimit",e[e.Persistence=1]="Persistence"}(e||(exports.CodexThreadContentFailureKind=e={}));

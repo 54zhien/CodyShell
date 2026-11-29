@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.TraceService=void 0;class TraceService{static measure(e,r){return r()}static measureWithArgs(e,r,t){return t()}}exports.TraceService=TraceService;

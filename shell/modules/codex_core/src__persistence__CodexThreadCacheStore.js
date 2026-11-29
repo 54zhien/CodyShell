@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexThreadSaveOutcome=exports.predictionThreadLimit=void 0,exports.predictionThreadLimit=8,function(e){e[e.Updated=0]="Updated",e[e.KeptExisting=1]="KeptExisting",e[e.NotRetained=2]="NotRetained"}(e||(exports.CodexThreadSaveOutcome=e={}));

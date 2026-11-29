@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.ComposerModelSelectionKind=void 0,function(e){e[e.Model=0]="Model",e[e.Effort=1]="Effort"}(e||(exports.ComposerModelSelectionKind=e={}));

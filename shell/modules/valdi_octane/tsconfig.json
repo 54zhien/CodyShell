@@ -1,0 +1,58 @@
+{
+    "extends": "../../../../../modules/_configs/base.tsconfig.json",
+    "compilerOptions": {
+        "paths": {
+            "valdi_octane/*": [
+                "./*"
+            ],
+            "jasmine/*": [
+                "../jasmine/*"
+            ],
+            "coreutils/*": [
+                "../coreutils/*"
+            ],
+            "source_map/*": [
+                "../source_map/*"
+            ],
+            "valdi_tsx/*": [
+                "../valdi_tsx/*"
+            ],
+            "web_platform/*": [
+                "../web_platform/*"
+            ],
+            "valdi_core/*": [
+                "../valdi_core/*"
+            ],
+            "file_system/*": [
+                "../file_system/*"
+            ],
+            "valdi_cli/*": [
+                "../valdi_cli/*"
+            ],
+            "valdi_standalone/*": [
+                "../valdi_standalone/*"
+            ],
+            "valdi_runtime_bindings/*": [
+                "../valdi_runtime_bindings/*"
+            ],
+            "valdi_test/*": [
+                "../valdi_test/*",
+                "../../../../../bazel-out/darwin_arm64-fastbuild/bin/src/valdi_modules/src/valdi/valdi_test/.valdi_build/projectsync/generated_ts/valdi_test/*"
+            ],
+            "tslib": [
+                "../valdi_core/src/tslib"
+            ]
+        },
+        "types": [
+            "../../../../../modules/types/Long",
+            "../../../../../modules/types/Portable",
+            "../../../../../modules/types/globals"
+        ],
+        "rootDirs": [
+            ".."
+        ],
+        "lib": [
+            "ES2019"
+        ]
+    }
+}

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.defaultCodexDevicePreferences=void 0,exports.defaultCodexDevicePreferences={dismissKeyboardAfterSending:!0,incrementalSyncEnabled:!0,liveReadUpdates:!0,wrapCodeDiffLines:!0,showContextWindowUsage:!1};

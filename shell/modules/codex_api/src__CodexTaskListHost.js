@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexTaskListPresentation=void 0,function(e){e[e.Compact=0]="Compact",e[e.Hidden=1]="Hidden",e[e.Visible=2]="Visible"}(e||(exports.CodexTaskListPresentation=e={}));

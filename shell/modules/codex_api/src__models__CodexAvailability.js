@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexServiceAvailability=void 0,function(e){e[e.Available=0]="Available",e[e.PairingRequired=1]="PairingRequired",e[e.Unavailable=2]="Unavailable"}(e||(exports.CodexServiceAvailability=e={}));

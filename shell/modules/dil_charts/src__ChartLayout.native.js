@@ -1,0 +1,1 @@
+"use strict";function e(e,t){const r=new ResizeObserver(e=>{t({width:Math.max(0,Math.round(e[0].contentRect.width)),height:Math.max(0,Math.round(e[0].contentRect.height))})});return r.observe(e),r}Object.defineProperty(exports,"__esModule",{value:!0}),exports.observeChartSize=void 0,exports.observeChartSize=e;

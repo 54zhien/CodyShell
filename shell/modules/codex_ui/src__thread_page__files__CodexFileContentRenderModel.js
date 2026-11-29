@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.CODEX_FILE_PREVIEW_LINE_LIMIT=exports.CODEX_FILE_PREVIEW_CHARACTER_LIMIT=void 0,exports.CODEX_FILE_PREVIEW_CHARACTER_LIMIT=2e5,exports.CODEX_FILE_PREVIEW_LINE_LIMIT=1e3;

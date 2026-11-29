@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# build outputs
+build/
+DerivedData/
+*.ipa
+*.app.zip
+*.xcresult
+*.dSYM
+*.dSYM.zip
+xcuserdata/
+*.pbxuser
+*.mode1v3
+*.perspectivev3
+
+# valdi / node
+node_modules/
+.valdi/
+valdi_modules/
+*.log
+
+# local analysis scratch
+analysis/valdi/raw/

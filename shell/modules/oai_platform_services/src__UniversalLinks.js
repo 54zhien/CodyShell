@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.tryOpenUniversalLink=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics");function r(r,i,n){(0,e.isVersionAtLeast)(496)&&r?.tryOpenUniversalLink?r.tryOpenUniversalLink(i,n):n(!1)}exports.tryOpenUniversalLink=r;

@@ -1,0 +1,1 @@
+"use strict";var t;Object.defineProperty(exports,"__esModule",{value:!0}),exports.ConversationContentAlignment=void 0,function(t){t[t.Start=0]="Start",t[t.End=1]="End"}(t||(exports.ConversationContentAlignment=t={}));

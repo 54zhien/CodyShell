@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.codexSplitViewTheme=void 0;const e=require("oai_core/src/OAITokens");exports.codexSplitViewTheme={listWidth:340,homeComposerBottomSpacing:e.OAISpacing.Two,readerComposerBottomSpacing:e.OAISpacing.One,welcomeIconSize:48,readableWidth:728,toolbarHeight:44,actionGap:14,toolbarGap:e.OAISpacing.One};

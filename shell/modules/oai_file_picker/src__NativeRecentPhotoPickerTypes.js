@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.NativeRecentPhotoPickerPhase=void 0,function(e){e[e.Loading=0]="Loading",e[e.AwaitingPermission=1]="AwaitingPermission",e[e.Ready=2]="Ready",e[e.Importing=3]="Importing",e[e.Completed=4]="Completed",e[e.Cancelled=5]="Cancelled",e[e.Failed=6]="Failed"}(e||(exports.NativeRecentPhotoPickerPhase=e={}));

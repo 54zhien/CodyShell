@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0});let e=0;const t=setTimeout(()=>{},1e4),s=setInterval(()=>{if(e++,2===e){postMessage({timeout:t,interval:s})}},0);onmessage=t=>{const s=t.data;clearInterval(s.timeout),clearTimeout(s.interval);const o=e;setTimeout(()=>{postMessage({ticksAtCancellation:o,ticksAfterCancellation:e}),close()},20)};

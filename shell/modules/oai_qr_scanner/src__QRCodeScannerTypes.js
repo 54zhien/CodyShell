@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.QRCodeScannerFailureKind=void 0,function(e){e[e.PermissionDenied=0]="PermissionDenied",e[e.Unavailable=1]="Unavailable",e[e.CaptureFailed=2]="CaptureFailed"}(e||(exports.QRCodeScannerFailureKind=e={}));

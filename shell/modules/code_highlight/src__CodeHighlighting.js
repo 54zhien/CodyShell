@@ -1,0 +1,1 @@
+"use strict";function e(e,o,t){let r=0,s=e.length;for(;r<s;){const t=r+s>>>1;e[t].to<=o?r=t+1:s=t}const n=[];for(let c=r;c<e.length;c++){const r=e[c];if(r.from>=t)break;n.push({...r,from:Math.max(r.from,o)-o,to:Math.min(r.to,t)-o})}return n}Object.defineProperty(exports,"__esModule",{value:!0}),exports.sliceCodeTokens=void 0,exports.sliceCodeTokens=e;

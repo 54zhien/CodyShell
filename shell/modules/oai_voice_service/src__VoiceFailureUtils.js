@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.getRecoveredTranscript=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics");function r(r){return(0,e.isVersionAtLeast)(449)?r.recoveredTranscript:void 0}exports.getRecoveredTranscript=r;

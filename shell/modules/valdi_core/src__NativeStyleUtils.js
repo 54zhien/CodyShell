@@ -1,0 +1,1 @@
+"use strict";function e(e){return r(void 0,e)}function r(e,t){if(!t||!0===t)return e;if(Array.isArray(t)){const o=e||{};for(const e of t)r(o,e);return o}return e?(Object.assign(e,t),e):t}Object.defineProperty(exports,"__esModule",{value:!0}),exports.mergeNativeStyles=void 0,exports.mergeNativeStyles=e;

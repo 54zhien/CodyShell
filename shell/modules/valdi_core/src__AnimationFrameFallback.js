@@ -1,0 +1,1 @@
+"use strict";function e(e){return setTimeout(()=>e(performance.now()),16)}Object.defineProperty(exports,"__esModule",{value:!0}),exports.requestAnimationFrameFallback=void 0,exports.requestAnimationFrameFallback=e;

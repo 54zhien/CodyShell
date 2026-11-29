@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supportsSVGElements=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics");function s(){return(0,e.isVersionAtLeast)(236)}exports.supportsSVGElements=s;

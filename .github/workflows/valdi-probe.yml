@@ -1,0 +1,57 @@
+name: valdi-probe
+
+# M0 gate: can a GitHub-hosted macOS runner install Valdi, bootstrap a project,
+# and build for iOS? Everything we do without a Mac depends on this answer.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/valdi-probe.yml"
+      - "scripts/ci/probe-valdi.sh"
+
+jobs:
+  probe:
+    runs-on: macos-26
+    timeout-minutes: 90
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show runner identity
+        run: |
+          sw_vers
+          uname -m
+          df -h /
+
+      - name: Select Xcode 26.5
+        run: |
+          ls /Applications | grep -i xcode || true
+          sudo xcode-select -s /Applications/Xcode_26.5.app || sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Valdi CLI
+        run: |
+          node -v
+          npm -v
+          npm install -g @snap/valdi
+          valdi --version || true
+
+      - name: Probe
+        run: bash scripts/ci/probe-valdi.sh
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: valdi-probe-logs
+          path: |
+            probe.log
+            /tmp/probe/bootstrap.log
+          if-no-files-found: warn
+          retention-days: 14

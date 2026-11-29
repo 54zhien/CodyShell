@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supportsSVGColoring=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics"),r=require("../Device");function s(){return!r.Device.isWeb()&&(0,e.isVersionAtLeast)(220)}exports.supportsSVGColoring=s;

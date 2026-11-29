@@ -1,0 +1,1 @@
+"use strict";function e(e){const t=new Map,s=/\s*([^\s=]*)\s*=\s*(?:"((?:\\[\s\S]|[^"\\])*)"|([^\s]*))/g;let r,i=0;for(;null!==(r=s.exec(e))&&r.index===i;)r[1].length>0&&t.set(r[1],void 0===r[2]?r[3]:r[2].replace(/\\([\s\S])/g,"$1")),i=s.lastIndex;return t}Object.defineProperty(exports,"__esModule",{value:!0}),exports.directiveAttributes=void 0,exports.directiveAttributes=e;

@@ -1,0 +1,8451 @@
+[
+  {
+    "spec": "tslib",
+    "module": null,
+    "path": "tslib",
+    "modules": [
+      "chatgpt_health",
+      "chatgpt_shopping",
+      "chatgpt_wallet",
+      "chatgpt_wallet_approval",
+      "code_highlight",
+      "codex_ui",
+      "collaborative_editor",
+      "custom_instructions_ui",
+      "math_jax",
+      "oai_conversation",
+      "oai_integration_fixtures",
+      "oai_web_launcher",
+      "personalization_settings_ui"
+    ],
+    "constructed": 0,
+    "invoked": 1,
+    "members": [
+      {
+        "name": "Style",
+        "calls": 51,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "__decorate",
+        "calls": 36,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health",
+          "chatgpt_shopping",
+          "chatgpt_wallet",
+          "chatgpt_wallet_approval",
+          "code_highlight",
+          "codex_ui",
+          "collaborative_editor",
+          "custom_instructions_ui",
+          "oai_conversation",
+          "oai_integration_fixtures",
+          "oai_web_launcher",
+          "personalization_settings_ui"
+        ]
+      },
+      {
+        "name": "OAIColor",
+        "calls": 0,
+        "reads": 28,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Text",
+        "calls": 0,
+        "reads": 27,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Secondary",
+        "calls": 0,
+        "reads": 24,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui",
+          "oai_web_launcher"
+        ]
+      },
+      {
+        "name": "error",
+        "calls": 0,
+        "reads": 18,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui",
+          "oai_conversation"
+        ]
+      },
+      {
+        "name": "contact",
+        "calls": 0,
+        "reads": 17,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "System",
+        "calls": 0,
+        "reads": 17,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui",
+          "oai_web_launcher",
+          "personalization_settings_ui"
+        ]
+      },
+      {
+        "name": "Typography",
+        "calls": 0,
+        "reads": 17,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "TextTone",
+        "calls": 0,
+        "reads": 16,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "title",
+        "calls": 0,
+        "reads": 13,
+        "modules": [
+          "chatgpt_health",
+          "chatgpt_wallet",
+          "chatgpt_wallet_approval",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexOnboardingStep",
+        "calls": 0,
+        "reads": 12,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "snapshot",
+        "calls": 0,
+        "reads": 11,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "state",
+        "calls": 0,
+        "reads": 11,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "expanded",
+        "calls": 0,
+        "reads": 10,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "model",
+        "calls": 0,
+        "reads": 10,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "status",
+        "calls": 0,
+        "reads": 10,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui",
+          "oai_web_launcher"
+        ]
+      },
+      {
+        "name": "codex",
+        "calls": 0,
+        "reads": 9,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "id",
+        "calls": 0,
+        "reads": 9,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui",
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "key",
+        "calls": 0,
+        "reads": 9,
+        "modules": [
+          "codex_ui",
+          "personalization_settings_ui"
+        ]
+      },
+      {
+        "name": "Button",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Icon",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "label",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "codex_ui",
+          "custom_instructions_ui",
+          "personalization_settings_ui"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "source",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "code_highlight",
+          "codex_ui",
+          "oai_conversation"
+        ]
+      },
+      {
+        "name": "warn",
+        "calls": 8,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health",
+          "chatgpt_wallet",
+          "codex_ui",
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 7,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui",
+          "custom_instructions_ui",
+          "math_jax"
+        ]
+      },
+      {
+        "name": "detail",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "isDefault",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "renderModel",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "result",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "space",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "busy",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "default",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "lifetime",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "profileAction",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "scanner",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "value",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "ButtonVariant",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexLocalAuthenticationAvailability",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "connectionPhase",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "contactProfileId",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "Danger",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "displayName",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "exitStage",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "hasExpandedLayout",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "loading",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui",
+          "oai_conversation"
+        ]
+      },
+      {
+        "name": "OAIControlSize",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "outlineCapsule",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "platformServices",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui",
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "Ready",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "root",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "chatgpt_health",
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "section",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "text",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "accepted",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "adaptor",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "binding",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "cancel",
+        "calls": 4,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "centered",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "classification",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "contactProfilesError",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "dom",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "draft",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "errorMessage",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "initialValue",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "map",
+        "calls": 4,
+        "reads": 0,
+        "modules": [
+          "code_highlight",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "path",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "pendingContactProfileId",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "plan",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "present",
+        "calls": 4,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui",
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "resolve",
+        "calls": 4,
+        "reads": 0,
+        "modules": [
+          "code_highlight",
+          "codex_ui",
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "revision",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "scannerFailure",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Submitted",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "target",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "width",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "chatgpt_shopping"
+        ]
+      },
+      {
+        "name": "accountId",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "ActivityIndicator",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "annotations",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "availability",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "body",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "buttonLabel",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "cancelConflict",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "capsule",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Caption",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "code",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "collapsed",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "connected",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "contactProfilesStatus",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "content",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "covered",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "editAnnotationTitle",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "entries",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "header",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "html",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "icon",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "IconButton",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "interactive",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "isChangingDefault",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "kind",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Left",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "list",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "message",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "metrics",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Monitoring",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "mutationError",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "onReturn",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "permissions",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "personality",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "reason",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Right",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "row",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "scroll",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_health",
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "secondaryButtonLabel",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selectedSource",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selection",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Starting",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "stats",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "submissionPending",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "submit",
+        "calls": 2,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "subscribe",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "supportsIndependentWalletAddressEditors",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "Top",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "unsubscribe",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "username",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "__exportStar",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "addressAutocompleteActive",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "annotationComment",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "appearance",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "archivedThreads",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "AsbDirect",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "asset",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "oai_conversation"
+        ]
+      },
+      {
+        "name": "available",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Available",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "bullet",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "canSave",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "card",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexPairingInputKind",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "composer",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "composerState",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "contactCollection",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "contactInfo",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "contactProfiles",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "credits",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "discardPending",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "dismiss",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "draftId",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "draftText",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "email",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "emailPending",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "emptyMessage",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "failed",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui",
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "Failed",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "find",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "footer",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet",
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "footerBottom",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "footerHeight",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "healthConnectDetailSettingsFailed",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectPromptHistory",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "height",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "image",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "includeLogs",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "instructionText",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "invocations",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "isBusy",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "isPullRefreshing",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "isSaving",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "keys",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "lifetimeId",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "line",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "linkNotice",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "logger",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "name",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "NavigationPage",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "NavigationPageStatefulComponent",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "now",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "OAITheme",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "OAIThemeMode",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "observeInsets",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health",
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "page",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "percentage",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "prepare",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "refreshArchivedThreads",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "remaining",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "reset",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "roots",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "rows",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "runs",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "safeAreaBottom",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "saveBehavior",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "saveFailure",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "scrollExtension",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "sections",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "sectionTitle",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selected",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selectedThread",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selectedThreadKey",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selectionEnd",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selectionStart",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "setAttribute",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "setSidebarPinned",
+        "calls": 1,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "shareError",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "sidebarMode",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "single",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Sm",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "oai_web_launcher"
+        ]
+      },
+      {
+        "name": "sources",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "statRow",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "step",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "TitleSmall",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "oai_web_launcher"
+        ]
+      },
+      {
+        "name": "unarchiveError",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "unarchiving",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "$",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "add",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "addLabel",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "alertUnavailable",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "and",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "annotationDeleteAction",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "annotationPlaceholder",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "annotationSaveFailed",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "attachments",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "authentication",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "authenticationButtons",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "backgroundMonitoring",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Body",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "BodySmall",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_web_launcher"
+        ]
+      },
+      {
+        "name": "browse",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "bullets",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "cacheIds",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "camera",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "cameraShade",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Cancel",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "canDelete",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "cards",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_shopping"
+        ]
+      },
+      {
+        "name": "changeConfiguration",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "changeEnvironment",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "changeProject",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "changeSource",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "changeText",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "chevronRight",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "ChoosingRecovery",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "Classic",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "closeAnnotations",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexArchivedListPresenter",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexManualPairingContent",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexManualPairingPage",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexOnboardingPresenter",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexProfileAvatar",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexProfileHeatmap",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexProfilePresenter",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "CodexProfileShareCard",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "commonErrorTitle",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "Completed",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "composerCatalog",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "confirmsDelete",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "Connecting",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "contactProfilesLinkId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "continueButton",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "corners",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsAboutYouPlaceholder",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsAccessibilityLabel",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsAndroidPlaceholder",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsCharacterCountAccessibilityLabel",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsDiscard",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsDoneAccessibilityLabel",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsKeepEditing",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsPlaceholder",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsSaveErrorMessage",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsUnsavedChangesMessage",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "customInstructionsUnsavedChangesTitle",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "Delete",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "description",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "personalization_settings_ui"
+        ]
+      },
+      {
+        "name": "DesktopRelay",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Destructive",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "dirty",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "dismissUnarchiveError",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "divider",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "editingName",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "emailLabel",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "emailSent",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "empty",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "emptyContent",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "faceFrame",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "field",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "files",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "finish",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "floatingFooter",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "focusChanged",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "focused",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "focusWithSelection",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "frame",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "GeometricPathBuilder",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "getBBox",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "getDisplayBottomInset",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "getDisplayScale",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "getDisplayTopInset",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "oai_web_launcher"
+        ]
+      },
+      {
+        "name": "getStatus",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "Ghost",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "group",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "handle",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "hasWork",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "headerSpacer",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDebugInspectorLoading",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDebugInspectorUnavailable",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDebugRefresh",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDebugWeightRequestable",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDebugWeightStillGranted",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailAllReset",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailClose",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailDebugTools",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailManagePermissions",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailMatchmakingFailed",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailResetAll",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailResetFailed",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailResetWeight",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailTitle",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectDetailWeightReset",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectQrSetup",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "iconButton",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "iconLabel",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "icons",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "identity",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "initialEditingId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "inputLabel",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "insertedText",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "insights",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "inspect",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "instructions",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "invocation",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "invocationIcon",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "language",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "code_highlight"
+        ]
+      },
+      {
+        "name": "localAuthentication",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Make",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "MakeDefault",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "management",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "manual",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "manualButton",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Medium",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_web_launcher"
+        ]
+      },
+      {
+        "name": "menuAnchor",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "metadata",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "modalRequestJson",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "needsReload",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "noPlugins",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Nova",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "observeDisplayInsetChange",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "observeState",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "onCommit",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "onDiscardFailed",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "onDraftChanged",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "onRetryFailed",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "open",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "openCreatedThread",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Opening",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "Pairing",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "parse",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "pause",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "permission",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "personalityValue",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "phase",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "png",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "presentation",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "profileLinkId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "progress",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "QRCodeScannerFailureKind",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "QRCodeScannerView",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "query",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "ready",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Rechecking",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "reduceMotion",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "reference",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "RefreshControl",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "refreshing",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "refreshProfileForDeletion",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "refreshThreadContent",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "removeAnnotation",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "renameThread",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "reportId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "requestId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "resolveNavigationTheme",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "resolveSettingsTheme",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "responseAnnotation",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "resume",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "reviewId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "rootSafeArea",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "saveAnnotation",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Saving",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "scanNeedsRetry",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "scannerContent",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "sectionButton",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "selectedActionId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "custom_instructions_ui"
+        ]
+      },
+      {
+        "name": "separator",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "setup",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "setupButtons",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "setupContent",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "shareChart",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "sharing",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "sheet",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "showDictationTextAutomatically",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "showTypes",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Soft",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "some",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "sourceName",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "startBackgroundMonitoring",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "stat",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "statistics",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "stopBackgroundMonitoring",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Stopped",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "submitFeedback",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "Submitting",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "subtitle",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "supportsWalletAddressErrorAlerts",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "Tertiary",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "thickness",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "math_jax"
+        ]
+      },
+      {
+        "name": "thread",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "threadId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "threadListVisible",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "titleGroup",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "trash",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "trim",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "truncated",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "unarchive",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "unarchiveThread",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "updateDraft",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "url",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "usageOverviewTitle",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "validation",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "viewParametersJson",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "WalletAddressPage",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "walletContactProfilesLoadError",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "wrapLines",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "x",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "coreutils/src/unicode/UnicodeNative",
+    "module": "coreutils",
+    "path": "src/unicode/UnicodeNative",
+    "modules": [
+      "codex_core",
+      "codex_ui",
+      "web_platform"
+    ],
+    "constructed": 1,
+    "invoked": 7,
+    "members": [
+      {
+        "name": "substring",
+        "calls": 29,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 25,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_state",
+        "calls": 0,
+        "reads": 20,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_pendingPullIntos",
+        "calls": 0,
+        "reads": 18,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_queueTotalSize",
+        "calls": 0,
+        "reads": 18,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_controlledReadableByteStream",
+        "calls": 0,
+        "reads": 16,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_reader",
+        "calls": 0,
+        "reads": 14,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "buffer",
+        "calls": 0,
+        "reads": 14,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "codePointAt",
+        "calls": 14,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "startsWith",
+        "calls": 13,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_storedError",
+        "calls": 0,
+        "reads": 12,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_pendingAbortRequest",
+        "calls": 0,
+        "reads": 11,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "host",
+        "calls": 0,
+        "reads": 11,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "indexOf",
+        "calls": 11,
+        "reads": 0,
+        "modules": [
+          "codex_ui",
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closedPromise_reject",
+        "calls": 2,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closedPromise_resolve",
+        "calls": 2,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_backpressure",
+        "calls": 0,
+        "reads": 9,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_queue",
+        "calls": 0,
+        "reads": 9,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "charCodeAt",
+        "calls": 9,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closeRequested",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_ownerReadableStream",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_writableStreamController",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_writer",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "port",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "scheme",
+        "calls": 0,
+        "reads": 8,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "test",
+        "calls": 8,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_byobRequest",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_ownerWritableStream",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "byteLength",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "prototype",
+        "calls": 0,
+        "reads": 7,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "slice",
+        "calls": 6,
+        "reads": 1,
+        "modules": [
+          "codex_ui",
+          "web_platform"
+        ]
+      },
+      {
+        "name": "split",
+        "calls": 7,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closeRequest",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_controlledReadableStream",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_controlledWritableStream",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_internalSetup",
+        "calls": 4,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_pullAgain",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_pulling",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_transformStreamController",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "password",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "setup",
+        "calls": 4,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closedPromise",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_inFlightWriteRequest",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readableStreamController",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readyPromise_reject",
+        "calls": 1,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readyPromise_resolve",
+        "calls": 1,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_strategySizeAlgorithm",
+        "calls": 2,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "path",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "toLowerCase",
+        "calls": 5,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "username",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "value",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_backpressureChangePromise",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closedPromiseState",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_finishPromise_reject",
+        "calls": 1,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_finishPromise_resolve",
+        "calls": 1,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_inFlightCloseRequest",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_pullAlgorithm",
+        "calls": 2,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readable",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readyPromiseState",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_writable",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "CODEX_IMAGE_BYTE_LIMIT",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "create",
+        "calls": 2,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "createDefaultIterator",
+        "calls": 3,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "done",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "highWaterMark",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "lastIndexOf",
+        "calls": 4,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_backpressureChangePromise_resolve",
+        "calls": 1,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_cancelAlgorithm",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_controlledTransformStream",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_disturbed",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_errorSteps",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_started",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_strategyHWM",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_writeRequests",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "byteOffset",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "charAt",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "convert",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "createUTF8Decoder",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_core",
+          "web_platform"
+        ]
+      },
+      {
+        "name": "decodeIntoString",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "codex_core",
+          "codex_ui",
+          "web_platform"
+        ]
+      },
+      {
+        "name": "DOMString",
+        "calls": 2,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "iterator",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "TypeError",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closeAlgorithm",
+        "calls": 1,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_closeSteps",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_elements",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readIntoRequests",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readRequests",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_readyPromise",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_transformAlgorithm",
+        "calls": 1,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_view",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_writeAlgorithm",
+        "calls": 1,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "cancel",
+        "calls": 1,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "createImpl",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "decodeCodexFileText",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "decodeCodexInlineImage",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "endsWith",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "forEach",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "fragment",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "href",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "implementation",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "install",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "interfaceDescriptor",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "is",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "isCodexImageData",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_ui"
+        ]
+      },
+      {
+        "name": "isImpl",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "mode",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_core",
+          "web_platform"
+        ]
+      },
+      {
+        "name": "name",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "new",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "preventCancel",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "query",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "replace",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "size",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "start",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "threadId",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "toString",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "URL",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "URLSearchParams",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "values",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "writable",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "__esModule",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_abortAlgorithm",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_asyncIteratorImpl",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_chunkSteps",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_finishPromise",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_flushAlgorithm",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_isFinished",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_next",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_ongoingPromise",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_promise",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "_reject",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "abort",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "aborted",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "any",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "Array",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "ArrayBuffer",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "ArrayBufferView",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "basicURLParse",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "boolean",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "BufferSource",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "byte",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "BYTES_PER_ELEMENT",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "bytesFilled",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "ByteString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "cannotHaveAUsernamePasswordPort",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "close",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "constructor",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "DataView",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "DOMTimeStamp",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "double",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "elementSize",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "encodeString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "entries",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "environmentId",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "eval",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "exec",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "float",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "flush",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "freeze",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "getReader",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "hasAnOpaquePath",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "hash",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "hostname",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "includes",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "index",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "isValidURLString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "long",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "map",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "nextMethod",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "normalize",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "object",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "Object",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "octet",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "origin",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "parseURL",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "parseURLWithValidationErrors",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "pathname",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "percentDecodeBytes",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "percentDecodeString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "preventAbort",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "preventClose",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "protocol",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "read",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "readable",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "readableType",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "readerType",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "search",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "searchParams",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "serializeHost",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "serializeInteger",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "serializePath",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "serializeURL",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "serializeURLOrigin",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "setThePassword",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "setTheUsername",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "short",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "signal",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "sort",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "source",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "toJSON",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "transform",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "type",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "undefined",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "USVString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "utf8ByteLength",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "viewConstructor",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "writableType",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "write",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "coreutils/src/Base64Native",
+    "module": "coreutils",
+    "path": "src/Base64Native",
+    "modules": [
+      "valdi_core",
+      "web_platform"
+    ],
+    "constructed": 0,
+    "invoked": 4,
+    "members": [
+      {
+        "name": "protocol",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "port",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "stream",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "atob",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "btoa",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "decodeFromBase64",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "hash",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "href",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "origin",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "valdi_core/src/DeviceBridge",
+    "module": "valdi_core",
+    "path": "src/DeviceBridge",
+    "modules": [
+      "chatgpt_shopping",
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "getDeviceLocales",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_shopping",
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "observeDisplayInsetChange",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "copyImageToClipboard",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getTimeZoneDstSecondsFromGMT",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getTimeZoneRawSecondsFromGMT",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "observeDisplaySizeChange",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "performHapticFeedback",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "prefersReducedMotion",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "setBackButtonObserver",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "writeClipboardText",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "get",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_shopping"
+        ]
+      },
+      {
+        "name": "getDisplayBottomInset",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDisplayHeight",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDisplayLeftInset",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDisplayRightInset",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDisplayScale",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDisplayTopInset",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDisplayWidth",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getLocaleUsesMetricSystem",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getModel",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getSmallestScreenWidthDp",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getSystemType",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getSystemVersion",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getTimeZoneName",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getUptimeMs",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getWindowHeight",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getWindowWidth",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "isDesktop",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "isIPad",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "isWeb",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "observe",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "observeDarkMode",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "../FilePreviewFactory",
+    "module": "valdi_ui",
+    "path": "src/FilePreviewFactory",
+    "modules": [
+      "valdi_ui"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "viewFactory",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "valdi_ui"
+        ]
+      },
+      {
+        "name": "viewModel",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "valdi_ui"
+        ]
+      },
+      {
+        "name": "FilePreview",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_ui"
+        ]
+      },
+      {
+        "name": "createFilePreviewViewFactory",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_ui"
+        ]
+      },
+      {
+        "name": "createInlineVideoViewFactory",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "../GlassPillPickerFactory",
+    "module": "valdi_ui",
+    "path": "src/GlassPillPickerFactory",
+    "modules": [
+      "valdi_ui"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createGlassPillPickerViewFactory",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "../NativeListFactory",
+    "module": "valdi_ui",
+    "path": "src/NativeListFactory",
+    "modules": [
+      "valdi_ui"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createNativeListViewFactory",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "../Strings",
+    "module": "valdi_core",
+    "path": "src/Strings",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "getLocalizedString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./AbortSignalNative",
+    "module": "valdi_core",
+    "path": "src/AbortSignalNative",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createAbortController",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./ApplicationBridge",
+    "module": "valdi_core",
+    "path": "src/ApplicationBridge",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "observeKeyboardHeight",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "isForegrounded",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "observeEnteredBackground",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "observeEnteredForeground",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getAppVersion",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "isIntegrationTestEnvironment",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "appVersion",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "isTestEnvironment",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./ApplicationStateNative",
+    "module": "valdi_core",
+    "path": "src/ApplicationStateNative",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "getState",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "observeState",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./Base64Native",
+    "module": "coreutils",
+    "path": "src/Base64Native",
+    "modules": [
+      "coreutils"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "endsWith",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "decodeFromBase64",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "decodeFromBase64Async",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "encodeToBase64",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "encodeToBase64Async",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "indexOf",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "coreutils"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./BitmapNative",
+    "module": "drawing",
+    "path": "src/BitmapNative",
+    "modules": [
+      "drawing"
+    ],
+    "constructed": 0,
+    "invoked": 1,
+    "members": [
+      {
+        "name": "createNativeBitmap",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "decodeNativeBitmap",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "disposeNativeBitmap",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "encodeNativeBitmap",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "getNativeBitmapInfo",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "lockNativeBitmap",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "unlockNativeBitmap",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./BlobNative",
+    "module": "web_platform",
+    "path": "src/BlobNative",
+    "modules": [
+      "web_platform"
+    ],
+    "constructed": 0,
+    "invoked": 5,
+    "members": [
+      {
+        "name": "BlobData",
+        "calls": 3,
+        "reads": 4,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "buffer",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "byteLength",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "byteOffset",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "copyBytes",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "hasOwnProperty",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "name",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "replace",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "slice",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "stream",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      },
+      {
+        "name": "text",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "web_platform"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./ClientSQLNative",
+    "module": "client_sql",
+    "path": "src/ClientSQLNative",
+    "modules": [
+      "client_sql"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "openDatabase",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "client_sql"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./CompressedWidgetStateInflater",
+    "module": "dil_compiler",
+    "path": "src/CompressedWidgetStateInflater",
+    "modules": [
+      "dil_compiler"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "parseWidgetInitialStateJson",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "dil_compiler"
+        ]
+      },
+      {
+        "name": "parseWidgetInitialStateValue",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "dil_compiler"
+        ]
+      },
+      {
+        "name": "gunzipUtf8",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "dil_compiler"
+        ]
+      },
+      {
+        "name": "gunzipUtf8WithLimit",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "dil_compiler"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./FontManagerNative",
+    "module": "drawing",
+    "path": "src/FontManagerNative",
+    "modules": [
+      "drawing"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "getDefaultFontManager",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "makeScopedFontManager",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "registerFontFromData",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "registerFontFromFilePath",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./ManagedContextNative",
+    "module": "drawing",
+    "path": "src/ManagedContextNative",
+    "modules": [
+      "drawing"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "rasterFrame",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "createValdiContextWithSnapDrawing",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "destroyValdiContextWithSnapDrawing",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "disposeFrame",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "drawFrame",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "drawFrameSync",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "layoutAsync",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "measureAsync",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeAudioPlayer",
+    "module": "audio_player",
+    "path": "src/NativeAudioPlayer",
+    "modules": [
+      "audio_player"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createNativeAudioPlayerController",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "audio_player"
+        ]
+      },
+      {
+        "name": "durationSeconds",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "audio_player"
+        ]
+      },
+      {
+        "name": "message",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "audio_player"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeChatGPTApplication",
+    "module": "chatgpt_application",
+    "path": "src/NativeChatGPTApplication",
+    "modules": [
+      "chatgpt_application"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "ConsumerProduction",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_application"
+        ]
+      },
+      {
+        "name": "Development",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_application"
+        ]
+      },
+      {
+        "name": "getChatGPTApplicationInfo",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "chatgpt_application"
+        ]
+      },
+      {
+        "name": "ConsumerPreproduction",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_application"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_application"
+        ]
+      },
+      {
+        "name": "Internal",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_application"
+        ]
+      },
+      {
+        "name": "Intune",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_application"
+        ]
+      },
+      {
+        "name": "Other",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_application"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeHTTPClient",
+    "module": "valdi_http",
+    "path": "src/NativeHTTPClient",
+    "modules": [
+      "valdi_http"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "performRequest",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeLogging",
+    "module": "oai_logging",
+    "path": "src/NativeLogging",
+    "modules": [
+      "oai_logging"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "configureLogging",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_logging"
+        ]
+      },
+      {
+        "name": "getLoggingInstallation",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_logging"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeLottie",
+    "module": "lottie",
+    "path": "src/NativeLottie",
+    "modules": [
+      "lottie"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createLottieViewFactory",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "lottie"
+        ]
+      },
+      {
+        "name": "isLottieAnimatedImageSupported",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "lottie"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeMathRenderer",
+    "module": "math_renderer",
+    "path": "src/NativeMathRenderer",
+    "modules": [
+      "math_renderer"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "assign",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "math_renderer"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "math_renderer"
+        ]
+      },
+      {
+        "name": "registerMathFontData",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "math_renderer"
+        ]
+      },
+      {
+        "name": "renderLatex",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "math_renderer"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeMobileFileSaver",
+    "module": "mobile_file_saver",
+    "path": "src/NativeMobileFileSaver",
+    "modules": [
+      "mobile_file_saver"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "saveImageToPhotoLibrary",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "mobile_file_saver"
+        ]
+      },
+      {
+        "name": "saveMobileFile",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "mobile_file_saver"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeMultiplayerConnectionService",
+    "module": "chatgpt_multiplayer",
+    "path": "src/NativeMultiplayerConnectionService",
+    "modules": [
+      "chatgpt_multiplayer"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createNativeMultiplayerConnectionService",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_multiplayer"
+        ]
+      },
+      {
+        "name": "finish",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "chatgpt_multiplayer"
+        ]
+      },
+      {
+        "name": "isActive",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_multiplayer"
+        ]
+      },
+      {
+        "name": "openNativeMultiplayerSocket",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_multiplayer"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativePlatformAlert",
+    "module": "valdi_platform_alert",
+    "path": "src/NativePlatformAlert",
+    "modules": [
+      "valdi_platform_alert"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "id",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "valdi_platform_alert"
+        ]
+      },
+      {
+        "name": "presentPlatformAlert",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_platform_alert"
+        ]
+      },
+      {
+        "name": "presentPlatformAlertCancelable",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_platform_alert"
+        ]
+      },
+      {
+        "name": "presentPlatformAlertWithTextInput",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_platform_alert"
+        ]
+      },
+      {
+        "name": "role",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_platform_alert"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativePlatformBrowser",
+    "module": "valdi_platform_browser",
+    "path": "src/NativePlatformBrowser",
+    "modules": [
+      "valdi_platform_browser"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_platform_browser"
+        ]
+      },
+      {
+        "name": "openPlatformBrowser",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_platform_browser"
+        ]
+      },
+      {
+        "name": "openPlatformBrowserFullScreen",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_platform_browser"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeStreamingHTTPClient",
+    "module": "valdi_http",
+    "path": "src/NativeStreamingHTTPClient",
+    "modules": [
+      "valdi_http"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "body",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "headers",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "method",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "pathOrUrl",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "push",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "startStreamingRequest",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeValdiMetrics",
+    "module": "oai_metrics_service",
+    "path": "src/NativeValdiMetrics",
+    "modules": [
+      "oai_metrics_service"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "keys",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "oai_metrics_service"
+        ]
+      },
+      {
+        "name": "metric",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "oai_metrics_service"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "oai_metrics_service"
+        ]
+      },
+      {
+        "name": "installValdiMetricsService",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_metrics_service"
+        ]
+      },
+      {
+        "name": "kind",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_metrics_service"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./NativeWebSocket",
+    "module": "oai_websocket",
+    "path": "src/NativeWebSocket",
+    "modules": [
+      "oai_websocket"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createWebSocketFactory",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "oai_websocket"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "oai_websocket"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./UnicodeNative",
+    "module": "coreutils",
+    "path": "src/unicode/UnicodeNative",
+    "modules": [
+      "coreutils"
+    ],
+    "constructed": 0,
+    "invoked": 4,
+    "members": [
+      {
+        "name": "codepointsToStr",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "decodeIntoString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "decodeIntoStringStrict",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "encodeInto",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "encodeString",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "fatal",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "isWhitespaceAt",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "push",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "coreutils"
+        ]
+      },
+      {
+        "name": "strToCodepoints",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "coreutils"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "./WebViewNative",
+    "module": "valdi_webview",
+    "path": "src/WebViewNative",
+    "modules": [
+      "valdi_webview"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createNativeController",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_webview"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "address_autocomplete/src/NativeAddressAutocomplete",
+    "module": "address_autocomplete",
+    "path": "src/NativeAddressAutocomplete",
+    "modules": [
+      "chatgpt_wallet"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "cancel",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "city",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "countryCode",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "createAddressAutocompleteSession",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "dispose",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "line1",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "postalCode",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "region",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "resolve",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "search",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      },
+      {
+        "name": "searchAddress",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_wallet"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/HealthConnectAccountConnectionsClient",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/HealthConnectAccountConnectionsClient",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "Available",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "HealthConnectAccountConnectionsClient",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/HealthConnectPermissionLabels",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/HealthConnectPermissionLabels",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "permissionName",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "permissionStatus",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/HealthConnectPermissions",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/HealthConnectPermissions",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "HealthConnectPermissionStatus",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "HealthConnectPermission",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "HealthConnectAvailability",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/HealthConnectSetupContract",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/HealthConnectSetupContract",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "HealthConnectSetupOutcome",
+        "calls": 0,
+        "reads": 4,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "permissionsHost",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "request",
+        "calls": 1,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectSetup",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "recordTypes",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "supportsHealthConnectSetup",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/HealthConnectSetupEntry",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/HealthConnectSetupEntry",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createHealthConnectSetupEntry",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "request",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/HealthConnectStatus",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/HealthConnectStatus",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 2,
+    "members": [
+      {
+        "name": "HealthConnectStatusInspectionOutcome",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/internal/flow/HealthConnectFlowHostAdapter",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/internal/flow/HealthConnectFlowHostAdapter",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 2,
+    "members": [
+      {
+        "name": "createHealthConnectMatchmakingClient",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "createHealthConnectPermissionsClient",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "createHealthConnectStatusClient",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/internal/setup/HealthConnectSetupDependencies",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/internal/setup/HealthConnectSetupDependencies",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "getHealthConnectSetupStore",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/internal/setup/HealthConnectSetupPolicy",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/internal/setup/HealthConnectSetupPolicy",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "HealthConnectSetupSource",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "supportsHealthConnectSetup",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "Completed",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "HealthConnectExplicitAction",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "navigator",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "available",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "decideHealthConnectSetup",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "Failed",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectAddConnectionsAction",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "healthConnectSetup",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "openHealthConnectSettings",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "outcome",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "platformServices",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      },
+      {
+        "name": "Unavailable",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/internal/setup/HealthConnectSetupStore",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/internal/setup/HealthConnectSetupStore",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "workspaceAfterConnection",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "chatgpt_health_connect_permissions/src/Strings",
+    "module": "chatgpt_health_connect_permissions",
+    "path": "src/Strings",
+    "modules": [
+      "chatgpt_health"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "default",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "chatgpt_health"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "collaborative_editor/src/NativeEditorRuntime",
+    "module": "collaborative_editor",
+    "path": "src/NativeEditorRuntime",
+    "modules": [
+      "collaborative_editor"
+    ],
+    "constructed": 0,
+    "invoked": 5,
+    "members": [
+      {
+        "name": "data",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "has",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "indexOf",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "nodes",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "copy",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "includes",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "marks",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "parse",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "randomBytes",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "runSync",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "test",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      },
+      {
+        "name": "text",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "collaborative_editor"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "DateFormatting",
+    "module": null,
+    "path": "DateFormatting",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "DateAndTime",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "DateWithYearAndTime",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "formatDate",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "FullDateAndTime",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDate",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getDay",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getFullYear",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getHours",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getMinutes",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "getMonth",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "isAndroid",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "Time",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "WeekdayAndTime",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "Drawing",
+    "module": null,
+    "path": "Drawing",
+    "modules": [
+      "drawing"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "Drawing",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "drawing"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "fs",
+    "module": null,
+    "path": "fs",
+    "modules": [
+      "visualization_renderer"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "readFile",
+        "calls": 6,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "readFileSync",
+        "calls": 6,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "NumberFormatting",
+    "module": null,
+    "path": "NumberFormatting",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "formatNumber",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "formatNumberWithCurrency",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "split",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "toLocaleString",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "oai_background_execution/src/NativeBackgroundExecution",
+    "module": "oai_background_execution",
+    "path": "src/NativeBackgroundExecution",
+    "modules": [
+      "oai_platform_services"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createBackgroundExecutionService",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_platform_services"
+        ]
+      },
+      {
+        "name": "isIOS",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "oai_platform_services"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "oai_crypto/src/NativeCrypto",
+    "module": "oai_crypto",
+    "path": "src/NativeCrypto",
+    "modules": [
+      "codex_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "apiOrigin",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_core"
+        ]
+      },
+      {
+        "name": "sha256",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "oai_crypto/src/NativeProtectedKeys",
+    "module": "oai_crypto",
+    "path": "src/NativeProtectedKeys",
+    "modules": [
+      "codex_feature"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createProtectedKeyStore",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_feature"
+        ]
+      },
+      {
+        "name": "ForegroundOnly",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_feature"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "oai_device_integrity/src/NativeDeviceIntegrity",
+    "module": "oai_device_integrity",
+    "path": "src/NativeDeviceIntegrity",
+    "modules": [
+      "oai_platform_services"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createDeviceIntegrityService",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_platform_services"
+        ]
+      },
+      {
+        "name": "deviceIntegrityService",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "oai_platform_services"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "oai_file_picker/src/NativeFilePicker",
+    "module": "oai_file_picker",
+    "path": "src/NativeFilePicker",
+    "modules": [
+      "codex_feature"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createFilePickerService",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "codex_feature"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "path",
+    "module": null,
+    "path": "path",
+    "modules": [
+      "visualization_renderer"
+    ],
+    "constructed": 0,
+    "invoked": 21,
+    "members": [
+      {
+        "name": "normalize",
+        "calls": 12,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "dirname",
+        "calls": 6,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "style",
+        "calls": 0,
+        "reads": 6,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "buffer",
+        "calls": 0,
+        "reads": 5,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "addEventListener",
+        "calls": 4,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "Valdi",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "AudioContext",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "BlobBuilder",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "postMessage",
+        "calls": 1,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "push",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "replace",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "setImmediate",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "startsWith",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "substr",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "u",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "v",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "webkitAudioContext",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "y",
+        "calls": 0,
+        "reads": 2,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "acceptVideoChunk",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "ENVIRONMENT_IS_PTHREAD",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "format",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "grow",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "MozBlobBuilder",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "OGVCompat",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "OGVLoader",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "OGVMediaError",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "OGVMediaType",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "OGVPlayer",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "OGVTimeRanges",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "OGVVersion",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "Terriberry",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "Uint32Array",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "unshift",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "WebAssembly",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "WebKitBlobBuilder",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      },
+      {
+        "name": "Worker",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "visualization_renderer"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "PersistentStoreNative",
+    "module": null,
+    "path": "PersistentStoreNative",
+    "modules": [
+      "persistence"
+    ],
+    "constructed": 0,
+    "invoked": 2,
+    "members": [
+      {
+        "name": "AnyAppState",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "exists",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "fetch",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "fetchAll",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "ForegroundOnly",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "includes",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "newPersistentStore",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "remove",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "removeAll",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "store",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "persistence"
+        ]
+      },
+      {
+        "name": "supportsForegroundAccess",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "persistence"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "TCPSocket",
+    "module": null,
+    "path": "TCPSocket",
+    "modules": [
+      "valdi_http"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "send",
+        "calls": 6,
+        "reads": 0,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "length",
+        "calls": 0,
+        "reads": 3,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "subarray",
+        "calls": 3,
+        "reads": 0,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "substring",
+        "calls": 2,
+        "reads": 0,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "buffer",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "createServer",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "indexOf",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_http"
+        ]
+      },
+      {
+        "name": "message",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_http"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "valdi_webview/src/WebViewNative",
+    "module": "valdi_webview",
+    "path": "src/WebViewNative",
+    "modules": [
+      "valdi_ui"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "createNativeController",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_ui"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "web_platform/src/BlobNative",
+    "module": "web_platform",
+    "path": "src/BlobNative",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "BlobData",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  },
+  {
+    "spec": "web_platform/src/StorageNative",
+    "module": "web_platform",
+    "path": "src/StorageNative",
+    "modules": [
+      "valdi_core"
+    ],
+    "constructed": 0,
+    "invoked": 0,
+    "members": [
+      {
+        "name": "defineProperty",
+        "calls": 1,
+        "reads": 0,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "localStorage",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      },
+      {
+        "name": "sessionStorage",
+        "calls": 0,
+        "reads": 1,
+        "modules": [
+          "valdi_core"
+        ]
+      }
+    ]
+  }
+]

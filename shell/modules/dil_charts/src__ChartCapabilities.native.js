@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supportsNativeCharts=void 0;const s=require("valdi_tsx/src/CompilerIntrinsics");function t(){return(0,s.isVersionAtLeast)(401)}exports.supportsNativeCharts=t;

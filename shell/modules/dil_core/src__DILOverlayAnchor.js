@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.overlayAnchorIdentity=void 0;const e=require("valdi_core/src/ElementRef");function t(t){return t instanceof e.ElementRef?t:t?.identity}exports.overlayAnchorIdentity=t;

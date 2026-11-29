@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexSplitStyle=void 0,function(e){e[e.Standard=0]="Standard",e[e.PaneToolbar=1]="PaneToolbar"}(e||(exports.CodexSplitStyle=e={}));

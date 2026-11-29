@@ -1,0 +1,31 @@
+{
+  "extends": "../../../../../modules/_configs/base.tsconfig.json",
+  "compilerOptions": {
+    "noImplicitReturns": true,
+    "noImplicitAny": true,
+    "strict": true,
+    "jsx": "preserve",
+    "paths": {
+      "valdi_core/*": ["./*"],
+      "valdi_tsx/*": ["../valdi_tsx/*"],
+      "jasmine/*": ["../jasmine/*"],
+      "coreutils/*": ["../coreutils/*"],
+      "source_map/*": ["../source_map/*"],
+      "valdi_runtime_bindings/*": ["../valdi_runtime_bindings/*"],
+      "web_platform/*": ["../web_platform/*"],
+      "NumberFormatting": ["./src/NumberFormatting"],
+      "DateFormatting": ["./src/DateFormatting"],
+      "Valdi": ["./src/Valdi"],
+      "tslib": ["./src/tslib.d.ts"],
+      "jasmine": ["../jasmine/src/jasmine.d.ts"]
+    },
+    "lib": ["ES2019"],
+    "types": [
+      "../../../../../modules/types/Long",
+      "../../../../../modules/types/Portable",
+      "../../../../../modules/types/globals"
+    ],
+    "rootDirs": [".."],
+    "moduleSuffixes": [".stylex-portable.d", ""]
+  }
+}

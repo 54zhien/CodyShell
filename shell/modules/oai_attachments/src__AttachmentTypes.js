@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.EMPTY_ATTACHMENT_DRAFT_STATE=void 0,exports.EMPTY_ATTACHMENT_DRAFT_STATE=Object.freeze({items:Object.freeze([]),picking:!1,error:void 0});

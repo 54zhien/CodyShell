@@ -1,0 +1,1 @@
+"use strict";var e;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexNavigationAction=void 0,function(e){e[e.Reselect=0]="Reselect",e[e.Home=1]="Home",e[e.NewTask=2]="NewTask"}(e||(exports.CodexNavigationAction=e={}));

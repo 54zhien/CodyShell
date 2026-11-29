@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supportsComposerPrediction=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics"),r=require("valdi_ui/src/Platform");function s(){return(0,r.isNativeIOS)()&&(0,e.isVersionAtLeast)(380)}exports.supportsComposerPrediction=s;

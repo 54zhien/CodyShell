@@ -1,0 +1,2 @@
+// Resource SHA256: 41efc5e57c366c0f0e63ca4a25c8a69b35eed6261d418a563aca7b8e18008053
+exports.default = require('valdi_core/src/Valdi').getModuleFileEntryAsBytes("dil_text", "strings/strings-sl.json");

@@ -1,0 +1,1 @@
+"use strict";var t;Object.defineProperty(exports,"__esModule",{value:!0}),exports.CodexSubagentStatus=void 0,function(t){t[t.Working=0]="Working",t[t.WaitingForApproval=1]="WaitingForApproval",t[t.WaitingForInput=2]="WaitingForInput",t[t.Done=3]="Done",t[t.Interrupted=4]="Interrupted",t[t.Failed=5]="Failed",t[t.Unknown=6]="Unknown"}(t||(exports.CodexSubagentStatus=t={}));

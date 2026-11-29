@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.installWebStorage=void 0;const e=require("web_platform/src/Storage"),t=require("web_platform/src/StorageNative");function o(){(0,e.installStorage)({local:t.localStorage,session:t.sessionStorage})}exports.installWebStorage=o;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supports3DTransforms=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics"),s=require("./Device");function r(){return s.Device.isWeb()||(0,e.isVersionAtLeast)(161)}exports.supports3DTransforms=r;

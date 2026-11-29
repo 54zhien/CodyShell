@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.observeCodexDiffLineWrapping=void 0;const e=require("valdi_rxjs/src/operators/map"),r=require("valdi_rxjs/src/operators/distinctUntilChanged");function i(i){return i.state.pipe((0,e.map)(e=>e.devicePreferences.wrapCodeDiffLines),(0,r.distinctUntilChanged)())}exports.observeCodexDiffLineWrapping=i;

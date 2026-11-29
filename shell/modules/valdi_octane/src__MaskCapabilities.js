@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.supportsMaskStyles=void 0;const s=require("valdi_tsx/src/CompilerIntrinsics");function e(){return(0,s.isVersionAtLeast)(466)}exports.supportsMaskStyles=e;

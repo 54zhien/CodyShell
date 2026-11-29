@@ -1,0 +1,1 @@
+"use strict";var e,t;Object.defineProperty(exports,"__esModule",{value:!0}),exports.ElementWheelDeltaMode=exports.ElementPointerType=void 0,function(e){e.Unknown="",e.Mouse="mouse",e.Pen="pen",e.Touch="touch"}(e||(exports.ElementPointerType=e={})),function(e){e[e.Pixel=0]="Pixel",e[e.Line=1]="Line",e[e.Page=2]="Page"}(t||(exports.ElementWheelDeltaMode=t={}));

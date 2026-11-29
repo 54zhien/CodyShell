@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.getScopedAuthorizationService=void 0;const e=require("valdi_tsx/src/CompilerIntrinsics");function t(t){if((0,e.isVersionAtLeast)(296))return t.scopedAuthorizationService}exports.getScopedAuthorizationService=t;

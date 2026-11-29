@@ -1,0 +1,2 @@
+// Resource SHA256: bed8d97b293f0aba0643f427e55b8d1628642ce9357a3e51b408ee7c9d8952a7
+exports.default = require('valdi_core/src/Valdi').getModuleFileEntryAsBytes("personalization_settings_ui", "strings/strings-zh-Hans.json");
