@@ -11,9 +11,9 @@ echo "---- workspace"
 ls -la /tmp/probe/app 2>&1 | head -20
 echo "---- bazel-bin"
 ls -la /tmp/probe/app/bazel-bin 2>&1 | head -25
-APP=$(find /tmp/probe/app/bazel-bin -maxdepth 4 -name "*.app" -type d 2>/dev/null | head -1)
+APP=$(find -L /tmp/probe/app/bazel-bin -maxdepth 4 -name "*.app" -type d 2>/dev/null | head -1)
 if [ -z "$APP" ]; then
-  IPA=$(find /tmp/probe/app/bazel-bin -maxdepth 2 -name "*.ipa" 2>/dev/null | head -1)
+  IPA=$(find -L /tmp/probe/app/bazel-bin -maxdepth 2 -name "*.ipa" 2>/dev/null | head -1)
   if [ -n "$IPA" ]; then
     echo "unpacking $IPA"
     rm -rf /tmp/simipa && mkdir -p /tmp/simipa
