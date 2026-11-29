@@ -51,16 +51,18 @@ section "doctor (after dev_setup)"
 run "valdi doctor" valdi doctor
 
 section "bootstrap"
-mkdir -p /tmp/probe
-cd /tmp/probe
-{
-  echo "---- valdi bootstrap"
-  valdi bootstrap || echo "---- valdi bootstrap: exit=$?"
-} 2>&1 | tee bootstrap.log
+rm -rf /tmp/probe
+mkdir -p /tmp/probe/app
+cd /tmp/probe/app
+run "valdi bootstrap" valdi bootstrap
 echo "---- tree"
 ls -la
+find . -maxdepth 2 -type f | head -40
 find . -maxdepth 2 -name "*.yaml" -o -maxdepth 2 -name "*.bzl" -o -maxdepth 2 -name "package.json" | head -40
 
+section "build (iOS simulator)"
+run "valdi build ios" valdi build ios --build_config debug --simulator
+run "built apps" bash -c 'find /tmp/probe -maxdepth 8 -name "*.app" -print | head -20'
 section "build surface"
 run "valdi build --help" valdi build --help
 run "valdi install --help" valdi install --help
