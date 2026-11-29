@@ -83,7 +83,7 @@ if "shell_prebuilt" not in s:
     print("BUILD.bazel: resources patched")
 s, n = re.subn(
     r'root_component_path = "[^"]*"',
-    'root_component_path = "codex_feature/src/CodexFeatureRoot"',
+    'root_component_path = "CodexFeatureRoot@codex_feature/src/CodexFeatureRoot"',
     s,
     count=1,
 )
