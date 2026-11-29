@@ -8,6 +8,15 @@ LOG="${PWD}/probe.log"
 : > "${LOG}"
 exec > >(tee -a "${LOG}") 2>&1
 
+run_timeout() {
+  local secs="$1"; shift
+  "$@" & local pid=$!
+  ( sleep "$secs"; kill -TERM "$pid" 2>/dev/null ) & local watchdog=$!
+  wait "$pid"; local rc=$?
+  kill "$watchdog" 2>/dev/null || true
+  if [ "$rc" -eq 143 ]; then echo "---- killed after ${secs}s"; fi
+  return "$rc"
+}
 section() {
   echo
   echo "=============================================================="
@@ -101,7 +110,7 @@ find modules -name "*.tsx" -o -name "*.ts" | head -30
 
 section "build (iOS ${VALDI_BUILD_MODE:-device})"
 if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
-  run "valdi build ios (simulator)" timeout 2700 valdi build ios --build_config debug --simulator --application //:y_app_ios --debug
+  run "valdi build ios (simulator)" run_timeout 2700 valdi build ios --build_config debug --simulator --application //:y_app_ios --debug
 
   section "run in simulator"
   APP=$(find /tmp/probe/app/bazel-bin -maxdepth 4 -name "*.app" -type d 2>/dev/null | head -1)
@@ -109,7 +118,7 @@ if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
   if [ -n "$APP" ]; then
     DEVICE="iPhone 17"
     xcrun simctl boot "$DEVICE" 2>/dev/null || true
-    timeout 300 xcrun simctl bootstatus "$DEVICE" -b 2>/dev/null || true
+    run_timeout 300 xcrun simctl bootstatus "$DEVICE" -b 2>/dev/null || true
     xcrun simctl install booted "$APP" && echo "installed"
     xcrun simctl launch booted com.website.y 2>&1 | head -5
     sleep 8
@@ -205,7 +214,7 @@ PLIST
     -signer /tmp/probe/adhoc.crt -inkey /tmp/probe/adhoc.key \
     -outform der -out /tmp/probe/app/dummy.mobileprovision
   security cms -D -i /tmp/probe/app/dummy.mobileprovision >/dev/null && echo "profile decodes with security cms" || echo "security cms decode failed (openssl fallback expected)"
-  run "valdi build ios (device)" timeout 3600 valdi build ios --build_config release --no-simulator \
+  run "valdi build ios (device)" run_timeout 3600 valdi build ios --build_config release --no-simulator \
     --application //:y_app_ios --bazel_args="--ios_signing_cert_name=-"
 fi
 
