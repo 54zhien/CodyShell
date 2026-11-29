@@ -14,10 +14,6 @@ on:
         options:
           - device
           - simulator
-  push:
-    paths:
-      - ".github/workflows/valdi-probe.yml"
-      - "scripts/ci/probe-valdi.sh"
 
 permissions:
   contents: read
