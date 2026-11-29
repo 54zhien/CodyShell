@@ -25,7 +25,7 @@ concurrency:
 jobs:
   probe:
     runs-on: macos-26
-    timeout-minutes: 90
+    timeout-minutes: 120
     env:
       VALDI_BUILD_MODE: ${{ inputs.mode || 'device' }}
 
@@ -65,7 +65,7 @@ jobs:
             bazel-${{ runner.os }}-
 
       - name: Build
-        timeout-minutes: 45
+        timeout-minutes: 100
         run: bash scripts/ci/probe-valdi.sh
 
       - name: Run in simulator
