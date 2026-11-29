@@ -8,6 +8,15 @@ OUT="${GITHUB_WORKSPACE:-/tmp}/out"
 mkdir -p "$OUT"
 
 APP=$(find /tmp/probe/app/bazel-bin -maxdepth 4 -name "*.app" -type d 2>/dev/null | head -1)
+if [ -z "$APP" ]; then
+  IPA=$(find /tmp/probe/app/bazel-bin -maxdepth 2 -name "*.ipa" 2>/dev/null | head -1)
+  if [ -n "$IPA" ]; then
+    echo "unpacking $IPA"
+    rm -rf /tmp/simipa && mkdir -p /tmp/simipa
+    unzip -q "$IPA" -d /tmp/simipa
+    APP=$(find /tmp/simipa/Payload -maxdepth 1 -name "*.app" -type d 2>/dev/null | head -1)
+  fi
+fi
 echo "app bundle: ${APP:-none}"
 if [ -z "$APP" ]; then
   echo "no app bundle, nothing to launch"
