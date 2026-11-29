@@ -5,6 +5,15 @@ name: valdi-probe
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Build target"
+        required: true
+        default: device
+        type: choice
+        options:
+          - device
+          - simulator
   push:
     paths:
       - ".github/workflows/valdi-probe.yml"
@@ -14,13 +23,15 @@ permissions:
   contents: read
 
 concurrency:
-  group: valdi-probe
+  group: valdi-probe-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   probe:
     runs-on: macos-26
     timeout-minutes: 90
+    env:
+      VALDI_BUILD_MODE: ${{ inputs.mode || 'device' }}
 
     steps:
       - uses: actions/checkout@v4
@@ -60,5 +71,14 @@ jobs:
           path: |
             probe.log
             /tmp/probe/bootstrap.log
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Upload unsigned IPA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-ipa
+          path: out/*.ipa
           if-no-files-found: warn
           retention-days: 14

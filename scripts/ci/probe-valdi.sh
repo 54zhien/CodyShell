@@ -60,9 +60,28 @@ ls -la
 find . -maxdepth 3 -type f | head -60; echo "MODULE.bazel:"; ls -la MODULE.bazel 2>/dev/null || true
 find . -maxdepth 2 -name "*.yaml" -o -maxdepth 2 -name "*.bzl" -o -maxdepth 2 -name "package.json" | head -40
 
-section "build (iOS simulator)"
-run "valdi build ios" valdi build ios --build_config debug --simulator
-run "built apps" bash -c 'find /tmp/probe -maxdepth 8 -name "*.app" -print | head -20'
+section "build (iOS ${VALDI_BUILD_MODE:-device})"
+if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
+  run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios
+else
+  run "valdi build ios (device)" valdi build ios --build_config release --no-simulator --application //:y_app_ios
+fi
+
+section "package"
+mkdir -p "${GITHUB_WORKSPACE:-/tmp}/out"
+cp /tmp/probe/app/bazel-bin/*.ipa "${GITHUB_WORKSPACE:-/tmp}/out/" 2>/dev/null || echo "no ipa in bazel-bin"
+ls -la "${GITHUB_WORKSPACE:-/tmp}/out" || true
+for f in "${GITHUB_WORKSPACE:-/tmp}"/out/*.ipa; do
+  [ -e "$f" ] || continue
+  echo "---- $f"
+  unzip -l "$f" | head -20
+  rm -rf /tmp/ipa && mkdir -p /tmp/ipa && unzip -q "$f" -d /tmp/ipa
+  bin=$(find /tmp/ipa/Payload -maxdepth 2 -type f -perm -111 | head -1)
+  echo "binary: $bin"
+  lipo -info "$bin" || true
+  codesign -dv "$bin" 2>&1 | head -5 || true
+  find /tmp/ipa/Payload -maxdepth 2 -name "embedded.mobileprovision" -print
+done
 section "build surface"
 run "valdi build --help" valdi build --help
 run "valdi install --help" valdi install --help
