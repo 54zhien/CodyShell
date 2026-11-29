@@ -110,7 +110,7 @@ find modules -name "*.tsx" -o -name "*.ts" | head -30
 
 section "build (iOS ${VALDI_BUILD_MODE:-device})"
 if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
-  run "valdi build ios (simulator)" run_timeout 2700 valdi build ios --build_config debug --simulator --application //:y_app_ios --debug
+  run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios
 
   section "run in simulator"
   APP=$(find /tmp/probe/app/bazel-bin -maxdepth 4 -name "*.app" -type d 2>/dev/null | head -1)
