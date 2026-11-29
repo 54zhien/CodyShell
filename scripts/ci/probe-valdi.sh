@@ -116,7 +116,8 @@ if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
   APP=$(find /tmp/probe/app/bazel-bin -maxdepth 4 -name "*.app" -type d 2>/dev/null | head -1)
   echo "app bundle: ${APP:-none}"
   if [ -n "$APP" ]; then
-    DEVICE="iPhone 17"
+    DEVICE=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['name'] for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')))" 2>/dev/null || echo "iPhone 17")
+    echo "device: $DEVICE"
     xcrun simctl boot "$DEVICE" 2>/dev/null || true
     run_timeout 300 xcrun simctl bootstatus "$DEVICE" -b 2>/dev/null || true
     xcrun simctl install booted "$APP" && echo "installed"

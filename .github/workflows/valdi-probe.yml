@@ -56,6 +56,14 @@ jobs:
           npm install -g @snap/valdi
           valdi --version || true
 
+      - name: Restore Bazel cache
+        uses: actions/cache@v4
+        with:
+          path: /private/var/tmp/_bazel_runner
+          key: bazel-${{ runner.os }}-${{ hashFiles('scripts/ci/probe-valdi.sh') }}
+          restore-keys: |
+            bazel-${{ runner.os }}-
+
       - name: Probe
         run: bash scripts/ci/probe-valdi.sh
 
