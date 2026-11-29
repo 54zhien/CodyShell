@@ -72,16 +72,17 @@ else
 import pathlib
 p = pathlib.Path("/tmp/probe/app/BUILD.bazel")
 s = p.read_text()
-if "provisioning_profile" not in s:
+if "ios_provisioning_profile" not in s:
     s = s.replace(
-        "ios_application(",
-        'ios_application(\n    provisioning_profile = "//:dummy.mobileprovision",',
+        "valdi_application(",
+        'valdi_application(\n    ios_provisioning_profile = "//:dummy.mobileprovision",',
         1,
     )
     p.write_text(s)
     print("patched BUILD.bazel")
 else:
     print("BUILD.bazel already patched")
+print(s.splitlines()[0:8])
 PY
   printf 'placeholder' > /tmp/probe/app/dummy.mobileprovision
   run "valdi build ios (device)" valdi build ios --build_config release --no-simulator \
