@@ -1,0 +1,10 @@
+name: probe-min
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: macos-26
+    steps:
+      - run: uname -a && xcodebuild -version
