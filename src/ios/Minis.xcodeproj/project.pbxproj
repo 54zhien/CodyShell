@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AE15AC5407FE4DBBB622CF11 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = AE15AC5407FE4DBBB622CE11 /* AppIcon.icon */; };
+		AE15AC5407FE4DBBB622CF12 /* AppIcon-Light.icon in Resources */ = {isa = PBXBuildFile; fileRef = AE15AC5407FE4DBBB622CE12 /* AppIcon-Light.icon */; };
+		AE15AC5407FE4DBBB622CF13 /* AppIcon-Dark.icon in Resources */ = {isa = PBXBuildFile; fileRef = AE15AC5407FE4DBBB622CE13 /* AppIcon-Dark.icon */; };
 		21FED4B7BB6F6D9476C9992E /* VoiceProvider+System.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88993FC8E3F0199C6638F664 /* VoiceProvider+System.swift */; };
 		241D530017827D7F0EB604DE /* VoiceProviderFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2941B643B8A2F048A2B154E /* VoiceProviderFactory.swift */; };
 		2A4FD49F872431D703328384 /* VoiceOutputPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424510790AF3FB2452D3CCE3 /* VoiceOutputPlayer.swift */; };
@@ -722,6 +725,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		AE15AC5407FE4DBBB622CE11 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; name = AppIcon.icon; path = Resources/AppIcon.icon; sourceTree = "<group>"; };
+		AE15AC5407FE4DBBB622CE12 /* AppIcon-Light.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; name = AppIcon-Light.icon; path = Resources/AppIcon-Light.icon; sourceTree = "<group>"; };
+		AE15AC5407FE4DBBB622CE13 /* AppIcon-Dark.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; name = AppIcon-Dark.icon; path = Resources/AppIcon-Dark.icon; sourceTree = "<group>"; };
 		0ED149397BEA7E0408C92688 /* GroupVoiceModelsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupVoiceModelsView.swift; sourceTree = "<group>"; };
 		0F5379380323FA8C6477708C /* GroupSlotPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GroupSlotPicker.swift; sourceTree = "<group>"; };
 		16FF3462D09402F14B610CD6 /* VoiceWaveformView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VoiceWaveformView.swift; sourceTree = "<group>"; };
@@ -1686,6 +1692,9 @@
 				E5TH00012 /* MinisTestHost */,
 				E5TH0G000 /* MinisTests Embedded */,
 				AA26BD0E2F2E5FA500AECF2D /* Frameworks */,
+				AE15AC5407FE4DBBB622CE11 /* AppIcon.icon */,
+				AE15AC5407FE4DBBB622CE12 /* AppIcon-Light.icon */,
+				AE15AC5407FE4DBBB622CE13 /* AppIcon-Dark.icon */,
 				E51000032 /* Products */,
 				AACCC6B4300B9D590053F20D /* Recovered References */,
 			);
@@ -2959,6 +2968,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AE15AC5407FE4DBBB622CF11 /* AppIcon.icon in Resources */,
+				AE15AC5407FE4DBBB622CF12 /* AppIcon-Light.icon in Resources */,
+				AE15AC5407FE4DBBB622CF13 /* AppIcon-Dark.icon in Resources */,
 				E51000004 /* Preview Assets.xcassets in Resources */,
 				AA26CCB72F31067900AECF2D /* alpine-rootfs.zip in Resources */,
 				E5BSH0004 /* bashism_rules.json in Resources */,
@@ -4003,6 +4015,10 @@
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = (
+					AppIcon-Dark,
+					AppIcon-Light,
+				);
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Minis.entitlements;
@@ -4062,6 +4078,10 @@
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = (
+					AppIcon-Dark,
+					AppIcon-Light,
+				);
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Minis.entitlements;
