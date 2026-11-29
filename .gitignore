@@ -24,3 +24,15 @@ valdi_modules/
 
 # local analysis scratch
 analysis/valdi/raw/
+
+# local artifacts
+shot*/
+probe-artifacts/
+probe-device*/
+probe-logs/
+ipa*/
+simlogs*/
+simshot/
+sim/
+__pycache__/
+*.pyc
