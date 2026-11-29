@@ -54,10 +54,10 @@ section "bootstrap"
 rm -rf /tmp/probe
 mkdir -p /tmp/probe/app
 cd /tmp/probe/app
-run "valdi bootstrap" valdi bootstrap
+run "valdi bootstrap" bash -c 'yes y | valdi bootstrap'
 echo "---- tree"
 ls -la
-find . -maxdepth 2 -type f | head -40
+find . -maxdepth 3 -type f | head -60; echo "MODULE.bazel:"; ls -la MODULE.bazel 2>/dev/null || true
 find . -maxdepth 2 -name "*.yaml" -o -maxdepth 2 -name "*.bzl" -o -maxdepth 2 -name "package.json" | head -40
 
 section "build (iOS simulator)"
