@@ -61,12 +61,16 @@ find . -maxdepth 3 -type f | head -60; echo "MODULE.bazel:"; ls -la MODULE.bazel
 find . -maxdepth 2 -name "*.yaml" -o -maxdepth 2 -name "*.bzl" -o -maxdepth 2 -name "package.json" | head -40
 
 section "wire shell modules"
-mkdir -p /tmp/probe/app/shell_prebuilt
+mkdir -p /tmp/probe/app/shell_prebuilt /tmp/probe/app/shell_assets
 if ls "${GITHUB_WORKSPACE}"/shell/prebuilt/*.valdimodule >/dev/null 2>&1; then
   cp "${GITHUB_WORKSPACE}"/shell/prebuilt/*.valdimodule /tmp/probe/app/shell_prebuilt/
   echo "copied $(ls /tmp/probe/app/shell_prebuilt | wc -l) shell modules"
 else
   echo "no prebuilt shell modules in repo"
+fi
+if ls "${GITHUB_WORKSPACE}"/shell/assets/* >/dev/null 2>&1; then
+  cp "${GITHUB_WORKSPACE}"/shell/assets/* /tmp/probe/app/shell_assets/
+  echo "copied shell assets: $(ls /tmp/probe/app/shell_assets | tr '\n' ' ')"
 fi
 python3 - <<'PY'
 import pathlib
@@ -77,7 +81,7 @@ s = p.read_text()
 if "shell_prebuilt" not in s:
     s = s.replace(
         "valdi_application(",
-        'valdi_application(\n    resources = glob(["shell_prebuilt/*.valdimodule"]),',
+        'valdi_application(\n    resources = glob(["shell_prebuilt/*.valdimodule", "shell_assets/*"]),',
         1,
     )
     print("BUILD.bazel: resources patched")
