@@ -85,6 +85,70 @@ else:
 print(s.splitlines()[0:8])
 PY
   printf 'placeholder' > /tmp/probe/app/dummy.mobileprovision
+
+  # rules_apple extracts entitlements from the profile with `security cms -D`
+  # (falling back to `openssl smime -verify -noverify`), so the placeholder has
+  # to be a real CMS-signed plist. A throwaway self-signed certificate is enough:
+  # we sign ad-hoc anyway and the profile is replaced when the IPA is re-signed.
+  cat > /tmp/probe/profile.plist <<'PLIST'
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppIDName</key>
+	<string>Valdi AdHoc</string>
+	<key>ApplicationIdentifierPrefix</key>
+	<array>
+		<string>ABCDE12345</string>
+	</array>
+	<key>CreationDate</key>
+	<date>2026-01-01T00:00:00Z</date>
+	<key>Platform</key>
+	<array>
+		<string>iOS</string>
+	</array>
+	<key>IsXcodeManaged</key>
+	<false/>
+	<key>Entitlements</key>
+	<dict>
+		<key>application-identifier</key>
+		<string>ABCDE12345.com.website.y</string>
+		<key>com.apple.developer.team-identifier</key>
+		<string>ABCDE12345</string>
+		<key>get-task-allow</key>
+		<true/>
+		<key>keychain-access-groups</key>
+		<array>
+			<string>ABCDE12345.*</string>
+		</array>
+	</dict>
+	<key>ExpirationDate</key>
+	<date>2027-01-01T00:00:00Z</date>
+	<key>Name</key>
+	<string>Valdi AdHoc</string>
+	<key>TeamIdentifier</key>
+	<array>
+		<string>ABCDE12345</string>
+	</array>
+	<key>TeamName</key>
+	<string>Valdi</string>
+	<key>TimeToLive</key>
+	<integer>365</integer>
+	<key>UUID</key>
+	<string>00000000-0000-0000-0000-000000000000</string>
+	<key>Version</key>
+	<integer>1</integer>
+</dict>
+</plist>
+PLIST
+
+  openssl req -x509 -newkey rsa:2048 -nodes -days 2 \
+    -keyout /tmp/probe/adhoc.key -out /tmp/probe/adhoc.crt \
+    -subj "/CN=Valdi AdHoc" >/dev/null 2>&1
+  openssl smime -sign -nodetach -in /tmp/probe/profile.plist \
+    -signer /tmp/probe/adhoc.crt -inkey /tmp/probe/adhoc.key \
+    -outform der -out /tmp/probe/app/dummy.mobileprovision
+  security cms -D -i /tmp/probe/app/dummy.mobileprovision >/dev/null && echo "profile decodes with security cms" || echo "security cms decode failed (openssl fallback expected)"
   run "valdi build ios (device)" valdi build ios --build_config release --no-simulator \
     --application //:y_app_ios --bazel_args="--ios_signing_cert_name=-"
 fi
