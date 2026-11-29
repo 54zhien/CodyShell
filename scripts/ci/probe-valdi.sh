@@ -64,7 +64,28 @@ section "build (iOS ${VALDI_BUILD_MODE:-device})"
 if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
   run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios
 else
-  run "valdi build ios (device)" valdi build ios --build_config release --no-simulator --application //:y_app_ios
+  # rules_apple refuses to package a device app without a provisioning_profile
+  # attribute. We only need the packaged, ad-hoc signed .app so the IPA can be
+  # re-signed on-device, so embed a throwaway profile and force the ad-hoc
+  # identity instead of a real certificate.
+  python3 - <<'PY'
+import pathlib
+p = pathlib.Path("/tmp/probe/app/BUILD.bazel")
+s = p.read_text()
+if "provisioning_profile" not in s:
+    s = s.replace(
+        "ios_application(",
+        'ios_application(\n    provisioning_profile = "//:dummy.mobileprovision",',
+        1,
+    )
+    p.write_text(s)
+    print("patched BUILD.bazel")
+else:
+    print("BUILD.bazel already patched")
+PY
+  printf 'placeholder' > /tmp/probe/app/dummy.mobileprovision
+  run "valdi build ios (device)" valdi build ios --build_config release --no-simulator \
+    --application //:y_app_ios --bazel_args="--ios_signing_cert_name=-"
 fi
 
 section "package"

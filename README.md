@@ -58,6 +58,20 @@ git fetch upstream && git merge upstream/main
 
 ## 构建
 
-- **M0（现在）**：Actions → `valdi-probe` → 看日志与工件。
+- **M0（现在）**：Actions → `valdi-probe` → Run workflow → `mode=device` → 下载 `unsigned-ipa` 工件。
 - **M1 起**：`deps/build_*.sh` + `src/ios/Minis.xcodeproj`，由 Actions 的 `macos-26` 跑；
   首次全量构建包含 iSH / FFmpeg / Alpine rootfs，耗时以小时计，需要缓存。
+
+### 出包与自签
+
+CI 只负责编译，不持有任何证书：
+
+| 步骤 | 做法 |
+|---|---|
+| 1. 出包 | Actions 里跑 `valdi-probe`，`mode=device`（`--no-simulator --build_config release`） |
+| 2. 取件 | 下载 `unsigned-ipa` 工件（`y_app_ios.ipa`，未签名 / ad-hoc） |
+| 3. 自签 | 手机上用企业证书工具（ESign / 轻松签 / AltStore）导入 p12 + 描述文件后签名安装 |
+| 4. 换 ID | 签名工具里可直接改 bundle id；扩展必须保持 `主ID.AgentWidget` 这类前缀 |
+
+产物是 arm64 真机 slice，`Payload/*.app` 内 `Frameworks/` 需要一起重签——签名工具默认会做，
+手工签时按 `Frameworks → PlugIns → 主 App` 顺序。
