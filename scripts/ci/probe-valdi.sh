@@ -60,6 +60,32 @@ ls -la
 find . -maxdepth 3 -type f | head -60; echo "MODULE.bazel:"; ls -la MODULE.bazel 2>/dev/null || true
 find . -maxdepth 2 -name "*.yaml" -o -maxdepth 2 -name "*.bzl" -o -maxdepth 2 -name "package.json" | head -40
 
+section "wire shell modules"
+mkdir -p /tmp/probe/app/shell_prebuilt
+if ls "${GITHUB_WORKSPACE}"/shell/prebuilt/*.valdimodule >/dev/null 2>&1; then
+  cp "${GITHUB_WORKSPACE}"/shell/prebuilt/*.valdimodule /tmp/probe/app/shell_prebuilt/
+  echo "copied $(ls /tmp/probe/app/shell_prebuilt | wc -l) shell modules"
+else
+  echo "no prebuilt shell modules in repo"
+fi
+python3 - <<'PY'
+import pathlib
+p = pathlib.Path("/tmp/probe/app/BUILD.bazel")
+s = p.read_text()
+if "shell_prebuilt" not in s:
+    s = s.replace(
+        "valdi_application(",
+        'valdi_application(\n    resources = glob(["shell_prebuilt/*.valdimodule"]),',
+        1,
+    )
+    p.write_text(s)
+    print("BUILD.bazel: resources patched")
+print("---- BUILD.bazel")
+print(s)
+PY
+echo "---- app sources"
+find modules -name "*.tsx" -o -name "*.ts" | head -30
+
 section "build (iOS ${VALDI_BUILD_MODE:-device})"
 if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
   run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios
@@ -166,6 +192,8 @@ for f in "${GITHUB_WORKSPACE:-/tmp}"/out/*.ipa; do
   echo "binary: $bin"
   lipo -info "$bin" || true
   codesign -dv "$bin" 2>&1 | head -5 || true
+  echo "---- valdimodule in bundle"
+  ls -la /tmp/ipa/Payload/*/*.valdimodule 2>/dev/null | head -20 || echo "none"
   find /tmp/ipa/Payload -maxdepth 2 -name "embedded.mobileprovision" -print
 done
 section "build surface"
