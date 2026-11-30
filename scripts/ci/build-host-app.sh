@@ -72,7 +72,10 @@ $PB -c "Set :CFBundleName Cody" "$APP/Info.plist"
 $PB -c "Set :CFBundleDisplayName Cody" "$APP/Info.plist" 2>/dev/null || true
 
 echo "---- package"
-(cd "$WORK/payload" && zip -qry "$OUT/CodyShell.ipa" CodyShell.app)
+mkdir -p "$WORK/ipa/Payload"
+rm -rf "$WORK/ipa/Payload/CodyShell.app"
+mv "$APP" "$WORK/ipa/Payload/CodyShell.app"
+(cd "$WORK/ipa" && zip -qry "$OUT/CodyShell.ipa" Payload)
 ls -lh "$OUT/CodyShell.ipa"
 echo "---- layout"
 ls "$APP" | head -30
