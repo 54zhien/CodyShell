@@ -36,6 +36,101 @@ SRC="$WORK/base/Payload/ChatGPT.app"
 APP="$WORK/ipa/Payload/CodyShell.app"
 mkdir -p "$APP/Frameworks"
 
+if [ "${HOST_MODE:-thin}" = "diag" ]; then
+  echo "---- diag mode: probe the framework API and show it on screen"
+  mkdir -p "$APP/Frameworks"
+  [ -d "$APP/Frameworks/OpenAIXPlat.framework" ] || cp -R "$SRC/Frameworks/OpenAIXPlat.framework" "$APP/Frameworks/"
+  [ -d "$APP/Frameworks/Lottie.framework" ] || cp -R "$SRC/Frameworks/Lottie.framework" "$APP/Frameworks/" 2>/dev/null || true
+  cat > "$WORK/main_diag.m" <<'MM'
+#import <UIKit/UIKit.h>
+#import <objc/runtime.h>
+
+static NSMutableString *gLog;
+static void L(NSString *fmt, ...) {
+  va_list a; va_start(a, fmt);
+  NSString *s = [[NSString alloc] initWithFormat:fmt arguments:a];
+  va_end(a);
+  [gLog appendFormat:@"%@\n", s];
+}
+
+static void DumpClass(NSString *name) {
+  Class c = NSClassFromString(name);
+  L(@"== %@ : %@", name, c ? @"present" : @"MISSING");
+  if (!c) return;
+  unsigned int n = 0;
+  Method *ms = class_copyMethodList(object_getClass(c), &n);
+  if (n) { NSMutableArray *a = [NSMutableArray array]; for (unsigned i = 0; i < n; i++) [a addObject:NSStringFromSelector(method_getName(ms[i]))]; L(@"  class: %@", [a componentsJoinedByString:@", "]); }
+  free(ms); n = 0;
+  ms = class_copyMethodList(c, &n);
+  if (n) { NSMutableArray *a = [NSMutableArray array]; for (unsigned i = 0; i < n; i++) [a addObject:NSStringFromSelector(method_getName(ms[i]))]; L(@"  inst: %@", [a componentsJoinedByString:@", "]); }
+  free(ms);
+}
+
+@interface DiagDelegate : UIResponder <UIApplicationDelegate>
+@property (nonatomic, strong) UIWindow *window;
+@end
+
+@implementation DiagDelegate
+- (BOOL)application:(UIApplication *)app didFinishLaunchingWithOptions:(NSDictionary *)opts {
+  gLog = [NSMutableString string];
+  L(@"CodyShell diagnostics");
+  L(@"bundle: %@", [NSBundle mainBundle].bundleIdentifier);
+  for (NSString *n in @[@"SCValdiRuntime", @"SCValdiRootViewController", @"SCValdiBootstrappingDependencies", @"SCValdiAppMainDelegate", @"SCValdiBootstrappingSceneDelegate", @"SCValdiBootstrappingAppDelegate"]) DumpClass(n);
+
+  Class rt = NSClassFromString(@"SCValdiRuntime");
+  if (rt) {
+    @try { id r = [[rt alloc] init]; L(@"runtime init -> %@", r); } @catch (NSException *e) { L(@"runtime init threw: %@", e.reason); }
+  }
+  Class rvc = NSClassFromString(@"SCValdiRootViewController");
+  L(@"rootVC responds initWithComponentPath:owner:runtime: = %d", rvc && [rvc instancesRespondToSelector:NSSelectorFromString(@"initWithComponentPath:owner:runtime:")]);
+  L(@"modules in framework: %lu", (unsigned long)[[[NSBundle bundleWithIdentifier:@"com.openai.xplat"] ?: [NSBundle mainBundle] pathsForResourcesOfType:@"valdimodule" inDirectory:nil] count]);
+
+  UIWindow *w = [[UIWindow alloc] initWithFrame:[UIScreen mainScreen].bounds];
+  UITextView *tv = [[UITextView alloc] initWithFrame:w.bounds];
+  tv.text = gLog;
+  tv.font = [UIFont monospacedSystemFontOfSize:10 weight:UIFontWeightRegular];
+  tv.editable = NO;
+  UIViewController *vc = [UIViewController new];
+  vc.view = tv;
+  w.rootViewController = vc;
+  [w makeKeyAndVisible];
+  self.window = w;
+  return YES;
+}
+@end
+
+int main(int argc, char *argv[]) {
+  @autoreleasepool { return UIApplicationMain(argc, argv, nil, NSStringFromClass([DiagDelegate class])); }
+}
+MM
+  SDK=$(xcrun --sdk iphoneos --show-sdk-path)
+  xcrun --sdk iphoneos clang -arch arm64 -miphoneos-version-min=18.0 -fobjc-arc -isysroot "$SDK" \
+    -F "$APP/Frameworks" -framework OpenAIXPlat -framework Foundation -framework UIKit \
+    -Wl,-rpath,@executable_path/Frameworks "$WORK/main_diag.m" -o "$APP/CodyShell"
+  cat > "$APP/Info.plist" <<PLIST
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleExecutable</key><string>CodyShell</string>
+  <key>CFBundleIdentifier</key><string>${BUNDLE_ID}</string>
+  <key>CFBundleName</key><string>Cody</string>
+  <key>CFBundleDisplayName</key><string>Cody</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>MinimumOSVersion</key><string>18.0</string>
+  <key>UIDeviceFamily</key><array><integer>1</integer></array>
+  <key>UILaunchScreen</key><dict/>
+  <key>LSRequiresIPhoneOS</key><true/>
+</dict></plist>
+PLIST
+  codesign -f -s - --timestamp=none "$APP/Frameworks/OpenAIXPlat.framework" 2>/dev/null || true
+  codesign -f -s - --timestamp=none "$APP"
+  rm -f "$OUT/CodyShell.ipa"
+  (cd "$WORK/ipa" && zip -qry "$OUT/CodyShell.ipa" Payload)
+  ls -lh "$OUT/CodyShell.ipa"
+  exit 0
+fi
 if [ "${HOST_MODE:-thin}" = "full" ]; then
   echo "---- full mode: keep ChatGPT's own executable and frameworks"
   rm -rf "$APP"
