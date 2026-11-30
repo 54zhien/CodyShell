@@ -39,6 +39,13 @@ ACCOUNT_NEW = (
     "return " + STUB + "}"
 )
 
+ACCOUNT_CONTAINER_ENTRY = b"src/AccountContainer.js"
+LIFETIME_OLD = "t.lifetime.observeIsActive()"
+LIFETIME_NEW = (
+    "(t&&t.lifetime&&t.lifetime.observeIsActive?t.lifetime.observeIsActive():"
+    "{subscribe:function(cb){cb(1,void 0,!0);return function(){}}})"
+)
+
 ROOT_OLD = "onRender(){const e=(0,x.getAuthenticatedAccountService)(this.context.platformServices)"
 ROOT_NEW = (
     "onRender(){if(!this.viewModel)this.viewModel={};"
@@ -72,6 +79,7 @@ def patch_module(path: pathlib.Path, entry: bytes, old: str, new: str, label: st
 def main():
     total = patch_module(ACCOUNT, ACCOUNT_ENTRY, ACCOUNT_OLD, ACCOUNT_NEW, "account service")
     total += patch_module(ROOT, ROOT_ENTRY, ROOT_OLD, ROOT_NEW, "CodexFeatureRoot")
+    total += patch_module(ACCOUNT, ACCOUNT_CONTAINER_ENTRY, LIFETIME_OLD, LIFETIME_NEW, "AccountContainer lifetime")
     print(f"changed {total} entr(ies)")
 
 
