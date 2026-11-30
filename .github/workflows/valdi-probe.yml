@@ -14,6 +14,14 @@ on:
         options:
           - device
           - simulator
+      host_mode:
+        description: "Host app mode"
+        required: false
+        default: full
+        type: choice
+        options:
+          - thin
+          - full
       root:
         description: "Root component (Component@module/path)"
         required: false
