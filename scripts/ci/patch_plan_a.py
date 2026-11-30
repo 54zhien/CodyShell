@@ -54,22 +54,25 @@ ROOT_NEW = (
 )
 
 
-def patch_module(path: pathlib.Path, entry: bytes, old: str, new: str, label: str):
+def patch_module(path: pathlib.Path, entry: bytes, old: str, new: str, label: str, allow_many: bool = False):
     magic, entries = valdimodule.unpack(str(path))
     out = []
     changed = 0
     for name, data in entries:
         if name == entry:
             text = data.decode("utf-8")
+            count = text.count(old)
             if new in text:
                 print(f"{label}: already patched")
-            elif text.count(old) != 1:
-                raise SystemExit(f"{label}: expected 1 match, found {text.count(old)}")
+            elif count == 0:
+                print(f"{label}: nothing to patch")
+            elif count > 1 and not allow_many:
+                raise SystemExit(f"{label}: expected 1 match, found {count}")
             else:
                 text = text.replace(old, new)
                 data = text.encode("utf-8")
                 changed += 1
-                print(f"{label}: patched")
+                print(f"{label}: patched {count} occurrence(s)")
         out.append((name, data))
     if changed:
         path.write_bytes(valdimodule.pack(magic, out))
@@ -80,6 +83,14 @@ def main():
     total = patch_module(ACCOUNT, ACCOUNT_ENTRY, ACCOUNT_OLD, ACCOUNT_NEW, "account service")
     total += patch_module(ROOT, ROOT_ENTRY, ROOT_OLD, ROOT_NEW, "CodexFeatureRoot")
     total += patch_module(ACCOUNT, ACCOUNT_CONTAINER_ENTRY, LIFETIME_OLD, LIFETIME_NEW, "AccountContainer lifetime")
+    total += patch_module(
+        ROOT,
+        ROOT_ENTRY,
+        "this.context.platformServices",
+        "(this.context.platformServices||{})",
+        "CodexFeatureRoot platformServices",
+        allow_many=True,
+    )
     print(f"changed {total} entr(ies)")
 
 
