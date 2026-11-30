@@ -36,6 +36,26 @@ SRC="$WORK/base/Payload/ChatGPT.app"
 APP="$WORK/ipa/Payload/CodyShell.app"
 mkdir -p "$APP/Frameworks"
 
+if [ "${HOST_MODE:-thin}" = "full" ]; then
+  echo "---- full mode: keep ChatGPT's own executable and frameworks"
+  rm -rf "$APP"
+  cp -R "$SRC" "$APP"
+  rm -rf "$APP/PlugIns" "$APP/Extensions" "$APP/_CodeSignature" "$APP/Metadata.appintents"
+  rm -f "$APP/ChatGPT.debug.dylib"
+  PB=/usr/libexec/PlistBuddy
+  $PB -c "Set :CFBundleIdentifier ${BUNDLE_ID}" "$APP/Info.plist"
+  $PB -c "Set :CFBundleDisplayName Cody" "$APP/Info.plist" 2>/dev/null || true
+  $PB -c "Set :CFBundleName Cody" "$APP/Info.plist" 2>/dev/null || true
+  for fw in "$APP/Frameworks"/*.framework; do
+    [ -d "$fw" ] || continue
+    codesign -f -s - --timestamp=none "$fw" >/dev/null 2>&1 || true
+  done
+  codesign -f -s - --timestamp=none "$APP"
+  (cd "$WORK/ipa" && zip -qry "$OUT/CodyShell.ipa" Payload)
+  ls -lh "$OUT/CodyShell.ipa"
+  du -sh "$APP"
+  exit 0
+fi
 echo "---- copy runtime"
 cp -R "$SRC/Frameworks/OpenAIXPlat.framework" "$APP/Frameworks/"
 if [ -d "$SRC/Frameworks/Lottie.framework" ]; then

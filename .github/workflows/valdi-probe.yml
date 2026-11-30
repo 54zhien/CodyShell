@@ -43,6 +43,7 @@ jobs:
       - name: Build host app
         env:
           GH_TOKEN: ${{ github.token }}
+          HOST_MODE: ${{ inputs.host_mode || 'full' }}
         run: bash scripts/ci/build-host-app.sh
 
       - name: Upload host IPA
