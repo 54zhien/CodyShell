@@ -77,9 +77,10 @@ rm -rf "$WORK/ipa/Payload/CodyShell.app"
 mv "$APP" "$WORK/ipa/Payload/CodyShell.app"
 (cd "$WORK/ipa" && zip -qry "$OUT/CodyShell.ipa" Payload)
 ls -lh "$OUT/CodyShell.ipa"
+APP="$WORK/ipa/Payload/CodyShell.app"
 echo "---- layout"
-ls "$APP" | head -30
+ls "$APP" | head -20
 echo "---- frameworks"
-ls "$APP/Frameworks" | head -10
+ls "$APP/Frameworks" | head -8
 echo "---- modules in framework"
 ls "$APP/Frameworks/OpenAIXPlat.framework" | grep -c valdimodule || true
