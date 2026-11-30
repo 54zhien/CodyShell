@@ -28,6 +28,7 @@ if [ -z "$APP" ]; then
 fi
 
 DEVICE=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['name'] for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone')))" 2>/dev/null || echo "iPhone 17")
+bash "${GITHUB_WORKSPACE}/scripts/ci/overlay-core-modules.sh" "$APP"
 echo "device: $DEVICE"
 
 xcrun simctl boot "$DEVICE" 2>/dev/null || true
