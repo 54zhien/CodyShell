@@ -37,7 +37,7 @@ APP="$WORK/ipa/Payload/CodyShell.app"
 mkdir -p "$APP/Frameworks"
 
 if [ "${HOST_MODE:-thin}" = "diag" ]; then
-  echo "---- diag mode: probe the framework API and show it on screen"
+  echo "---- diag mode: subclass the framework bootstrap delegate"
   mkdir -p "$APP/Frameworks"
   [ -d "$APP/Frameworks/OpenAIXPlat.framework" ] || cp -R "$SRC/Frameworks/OpenAIXPlat.framework" "$APP/Frameworks/"
   [ -d "$APP/Frameworks/Lottie.framework" ] || cp -R "$SRC/Frameworks/Lottie.framework" "$APP/Frameworks/" 2>/dev/null || true
@@ -53,54 +53,71 @@ static void L(NSString *fmt, ...) {
   [gLog appendFormat:@"%@\n", s];
 }
 
-static void DumpClass(NSString *name) {
-  Class c = NSClassFromString(name);
-  L(@"== %@ : %@", name, c ? @"present" : @"MISSING");
-  if (!c) return;
-  unsigned int n = 0;
-  Method *ms = class_copyMethodList(object_getClass(c), &n);
-  if (n) { NSMutableArray *a = [NSMutableArray array]; for (unsigned i = 0; i < n; i++) [a addObject:NSStringFromSelector(method_getName(ms[i]))]; L(@"  class: %@", [a componentsJoinedByString:@", "]); }
-  free(ms); n = 0;
-  ms = class_copyMethodList(c, &n);
-  if (n) { NSMutableArray *a = [NSMutableArray array]; for (unsigned i = 0; i < n; i++) [a addObject:NSStringFromSelector(method_getName(ms[i]))]; L(@"  inst: %@", [a componentsJoinedByString:@", "]); }
-  free(ms);
-}
-
-@interface DiagDelegate : UIResponder <UIApplicationDelegate>
+@interface SCValdiBootstrappingAppDelegate : UIResponder <UIApplicationDelegate>
+@property (nonatomic, copy) NSString *rootValdiComponentPath;
 @property (nonatomic, strong) UIWindow *window;
+- (UIViewController *)createRootViewController;
+- (UIViewController *)createRootViewControllerForWindow:(id)window connectionOptions:(id)options;
+@end
+
+static UIViewController *gRootVC;
+
+@interface DiagDelegate : SCValdiBootstrappingAppDelegate
 @end
 
 @implementation DiagDelegate
 - (BOOL)application:(UIApplication *)app didFinishLaunchingWithOptions:(NSDictionary *)opts {
   gLog = [NSMutableString string];
-  L(@"CodyShell diagnostics");
-  L(@"bundle: %@", [NSBundle mainBundle].bundleIdentifier);
-  for (NSString *n in @[@"SCValdiRuntime", @"SCValdiRootViewController", @"SCValdiBootstrappingDependencies", @"SCValdiAppMainDelegate", @"SCValdiBootstrappingSceneDelegate", @"SCValdiBootstrappingAppDelegate"]) DumpClass(n);
+  L(@"CodyShell diag v2");
+  NSString *path = @"CodexFeatureRoot@codex_feature/src/CodexFeatureRoot";
+  @try {
+    self.rootValdiComponentPath = path;
+    L(@"set rootValdiComponentPath = %@", self.rootValdiComponentPath);
+  } @catch (NSException *e) { L(@"set path threw: %@", e.reason); }
 
-  Class rt = NSClassFromString(@"SCValdiRuntime");
-  if (rt) {
-    @try { id r = [[rt alloc] init]; L(@"runtime init -> %@", r); } @catch (NSException *e) { L(@"runtime init threw: %@", e.reason); }
+  BOOL ok = NO;
+  @try { ok = [super application:app didFinishLaunchingWithOptions:opts]; }
+  @catch (NSException *e) { L(@"super didFinish threw: %@", e.reason); }
+  L(@"super didFinish -> %d, window=%@", ok, self.window);
+
+  if (!self.window) {
+    UIWindow *w = [[UIWindow alloc] initWithFrame:[UIScreen mainScreen].bounds];
+    self.window = w;
+    L(@"created fallback window");
   }
-  Class rvc = NSClassFromString(@"SCValdiRootViewController");
-  L(@"rootVC responds initWithComponentPath:owner:runtime: = %d", rvc && [rvc instancesRespondToSelector:NSSelectorFromString(@"initWithComponentPath:owner:runtime:")]);
-  L(@"modules in framework: %lu", (unsigned long)[[[NSBundle bundleWithIdentifier:@"com.openai.xplat"] ?: [NSBundle mainBundle] pathsForResourcesOfType:@"valdimodule" inDirectory:nil] count]);
 
-  UIWindow *w = [[UIWindow alloc] initWithFrame:[UIScreen mainScreen].bounds];
-  UITextView *tv = [[UITextView alloc] initWithFrame:w.bounds];
-  tv.text = gLog;
-  tv.font = [UIFont monospacedSystemFontOfSize:10 weight:UIFontWeightRegular];
-  tv.editable = NO;
-  UIViewController *vc = [UIViewController new];
-  vc.view = tv;
-  w.rootViewController = vc;
-  [w makeKeyAndVisible];
-  self.window = w;
+  @try {
+    gRootVC = [self createRootViewController];
+    L(@"createRootViewController -> %@", gRootVC);
+  } @catch (NSException *e) { L(@"createRootViewController threw: %@", e.reason); }
+
+  if (!gRootVC) {
+    @try {
+      gRootVC = [self createRootViewControllerForWindow:self.window connectionOptions:nil];
+      L(@"createRootViewControllerForWindow -> %@", gRootVC);
+    } @catch (NSException *e) { L(@"createRootViewControllerForWindow threw: %@", e.reason); }
+  }
+
+  if (gRootVC) {
+    self.window.rootViewController = gRootVC;
+    [self.window makeKeyAndVisible];
+    L(@"attached root VC %@", NSStringFromClass([gRootVC class]));
+  } else {
+    UITextView *tv = [[UITextView alloc] initWithFrame:self.window.bounds];
+    tv.text = gLog;
+    tv.font = [UIFont monospacedSystemFontOfSize:10 weight:UIFontWeightRegular];
+    tv.editable = NO;
+    UIViewController *vc = [UIViewController new];
+    vc.view = tv;
+    self.window.rootViewController = vc;
+    [self.window makeKeyAndVisible];
+  }
   return YES;
 }
 @end
 
 int main(int argc, char *argv[]) {
-  @autoreleasepool { return UIApplicationMain(argc, argv, nil, NSStringFromClass([DiagDelegate class])); }
+  @autoreleasepool { return UIApplicationMain(argc, argv, nil, @"DiagDelegate"); }
 }
 MM
   SDK=$(xcrun --sdk iphoneos --show-sdk-path)
@@ -131,6 +148,7 @@ PLIST
   ls -lh "$OUT/CodyShell.ipa"
   exit 0
 fi
+
 if [ "${HOST_MODE:-thin}" = "full" ]; then
   echo "---- full mode: keep ChatGPT's own executable and frameworks"
   rm -rf "$APP"
