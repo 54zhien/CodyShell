@@ -124,6 +124,20 @@ cat > "$APP/Info.plist" <<PLIST
   <key>UISupportedInterfaceOrientations</key>
   <array><string>UIInterfaceOrientationPortrait</string></array>
   <key>UIApplicationSupportsIndirectInputEvents</key><true/>
+  <key>UIApplicationSceneManifest</key>
+  <dict>
+    <key>UIApplicationSupportsMultipleScenes</key><false/>
+    <key>UISceneConfigurations</key>
+    <dict>
+      <key>UIWindowSceneSessionRoleApplication</key>
+      <array>
+        <dict>
+          <key>UISceneConfigurationName</key><string>Default Configuration</string>
+          <key>UISceneDelegateClassName</key><string>SCValdiBootstrappingSceneDelegate</string>
+        </dict>
+      </array>
+    </dict>
+  </dict>
   <key>NSHumanReadableCopyright</key><string>Cody</string>
 </dict>
 </plist>
