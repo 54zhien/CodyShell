@@ -28,6 +28,32 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  host-app:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode 26.5
+        run: |
+          sudo xcode-select -s /Applications/Xcode_26.5.app || sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Build host app
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/ci/build-host-app.sh
+
+      - name: Upload host IPA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: host-ipa
+          path: out/*.ipa
+          if-no-files-found: warn
+          retention-days: 14
+
   probe:
     runs-on: macos-26
     timeout-minutes: 120
