@@ -28,8 +28,9 @@ ROOT_ENTRY = b"src/CodexFeatureRoot.js"
 
 STUB = (
     '({scope:{identifier:"cody"},identity:{accountUserId:"cody-user",'
-    'workspaceId:(typeof __codyAccountId!=="undefined"?__codyAccountId:"cody"),'
-    'apiOrigin:"https://cody.local"}})'
+    'workspaceId:"cody",apiOrigin:"https://cody.local"},'
+    'lifetime:{observeIsActive:function(){return {subscribe:function(cb){'
+    'cb(1,void 0,!0);return function(){}}}}}})'
 )
 
 ACCOUNT_OLD = "function t(t){if((0,e.isVersionAtLeast)(353))return t.authenticatedAccountService}"
