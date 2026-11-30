@@ -22,6 +22,7 @@ on:
         options:
           - thin
           - full
+          - diag
       root:
         description: "Root component (Component@module/path)"
         required: false
