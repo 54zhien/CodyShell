@@ -61,6 +61,14 @@ cp -R "$SRC/Frameworks/OpenAIXPlat.framework" "$APP/Frameworks/"
 if [ -d "$SRC/Frameworks/Lottie.framework" ]; then
   cp -R "$SRC/Frameworks/Lottie.framework" "$APP/Frameworks/"
 fi
+if [ "${OVERLAY_SHELL:-1}" = "1" ]; then
+  n=0
+  for f in "$ROOT"/shell/prebuilt/*.valdimodule; do
+    [ -e "$f" ] || continue
+    cp "$f" "$APP/Frameworks/OpenAIXPlat.framework/$(basename "$f")" && n=$((n+1))
+  done
+  echo "---- overlaid $n shell modules (plan-a stubs included)"
+fi
 cp "$SRC/Assets.car" "$APP/Assets.car"
 [ -f "$SRC/PrivacyInfo.xcprivacy" ] && cp "$SRC/PrivacyInfo.xcprivacy" "$APP/"
 printf 'APPL????' > "$APP/PkgInfo"
