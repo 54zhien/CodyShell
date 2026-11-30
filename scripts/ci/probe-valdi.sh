@@ -137,6 +137,16 @@ else
   echo "valdi source not found, skipping patch"
 fi
 
+CORE_SRC=/tmp/valdi-src/src/valdi_modules/src/valdi/valdi_core/src
+if [ -d "$CORE_SRC" ]; then
+  cat > "$CORE_SRC/ValdiRuntimeProvider.ts" <<'TS'
+export function getValdiRuntime(): any {
+  return (globalThis as any).runtime;
+}
+TS
+  echo "added valdi_core/src/ValdiRuntimeProvider.ts"
+fi
+
 section "build (iOS ${VALDI_BUILD_MODE:-device})"
 if [ "${VALDI_BUILD_MODE:-device}" = "simulator" ]; then
   run "valdi build ios (simulator)" valdi build ios --build_config debug --simulator --application //:y_app_ios --bazel_args="--override_module=valdi=/tmp/valdi-src"
