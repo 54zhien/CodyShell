@@ -110,6 +110,11 @@ cat > "$APP/Info.plist" <<PLIST
 PLIST
 plutil -lint "$APP/Info.plist"
 
+echo "---- ad-hoc sign (re-signing on device replaces this)"
+codesign -f -s - --timestamp=none "$APP/Frameworks/Lottie.framework" 2>/dev/null || true
+codesign -f -s - --timestamp=none "$APP/Frameworks/OpenAIXPlat.framework"
+codesign -f -s - --timestamp=none "$APP"
+codesign -dv "$APP" 2>&1 | head -5 || true
 echo "---- package"
 rm -f "$OUT/CodyShell.ipa"
 (cd "$WORK/ipa" && zip -qry "$OUT/CodyShell.ipa" Payload)
